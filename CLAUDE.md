@@ -135,7 +135,7 @@ Web用に縮小・圧縮してから `<app>/assets/` 配下へ配置する。
 |---|---|
 | 献立カート | `KondateCart/resources/assets/appstore-screenshots/<lang>/1125x2436/`、`.../producthunt/en/` |
 | フォーカスジム | `FocusGym/resources/assets/screenshots/ja/`、`FocusGym/resources/assets/producthunt/en/` |
-| 食べメモ | `TabeMemo/resources/assets/screenshots/` |
+| 食べメモ | `TabeMemo/resources/assets/store-1.6.1/out/<lang>/`（使い方ガイドの切り抜き元は同 `raw/iPhone/<lang>/`） |
 | Code Tweet | `Code-Tweet/docs/ad-assets/*.png` |
 
 ```bash
