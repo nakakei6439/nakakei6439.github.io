@@ -12,6 +12,10 @@
 | `tabememo/` | 食べメモ（TabeMemo） | [App Store](https://apps.apple.com/app/id6787073935) | トップ / プライバシーポリシー / 使い方ガイド |
 | `Code-Tweet/` | Code Tweet | [Web](https://code-tweet.vercel.app/) | トップ / プライバシーポリシー / 使い方ガイド |
 | `sameq/` | SameQ | iOS（審査準備中） | トップ / プライバシーポリシー / 利用規約 |
+| `relaxwithme/` | Relax with Me: Eyes | iOS（App Store 未公開） | サポート / プライバシーポリシー |
+
+`relaxwithme/` はアプリが App Store に出るまで、トップページには載せない。
+連絡先は、サポートページ（`relaxwithme/#contact`）に埋め込んだ Google フォーム。
 
 全ページ 8言語対応（日本語・英語・ドイツ語・スペイン語・フランス語・韓国語・簡体字・繁体字）。
 **例外: `sameq/` は現時点で日本語・英語の2言語のみ**（App Store審査提出を優先したため）。
