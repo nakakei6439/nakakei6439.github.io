@@ -87,6 +87,7 @@ gh api repos/nakakei6439/nakakei6439.github.io/pages/builds --jq '.[0].status'
 | `kondate-cart/how-to-use.html` | **共通部品**（全文 `data-i18n-html`） | なし |
 | `tabememo/index.html` | **共通部品** | **英語で直書き済み** |
 | `tabememo/privacy.html` | **共通部品**（全文 `data-i18n-html`） | なし |
+| `relaxwithme/{index,privacy}.html` | **共通部品** | 英語で直書き（画像なし） |
 | `Code-Tweet/index.html` | **共通部品**（入れ子キー・全文 `data-i18n-html`・自前の切替UI） | **英語で直書き済み** |
 | `Code-Tweet/{how-to-use,privacy-policy}.html` | 多言語化なし | なし |
 
