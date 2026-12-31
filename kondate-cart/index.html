@@ -7,7 +7,7 @@
   <link rel="icon" href="./icon.png">
 
   <!-- OGP / Twitter Card。クローラーは JS を実行しないため英語で直書きし、JS では書き換えない。 -->
-  <meta name="description" content="Plan your dinners once. KondateCart turns them into one shopping list, so you stop impulse-buying at the supermarket. Fully offline. iPhone.">
+  <meta name="description" content="Plan your week's meals, from dinner to breakfast and lunch. KondateCart turns them into one shopping list, so you stop impulse-buying. Works offline. iPhone.">
   <link rel="canonical" href="https://nakakei6439.github.io/kondate-cart/">
 
   <meta property="og:type" content="website">
@@ -15,15 +15,15 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://nakakei6439.github.io/kondate-cart/">
   <meta property="og:title" content="KondateCart — Plan the week's meals, the shopping list builds itself">
-  <meta property="og:description" content="Plan your dinners once. KondateCart turns them into one shopping list, so you stop impulse-buying at the supermarket. Fully offline. iPhone.">
+  <meta property="og:description" content="Plan your week's meals, from dinner to breakfast and lunch. KondateCart turns them into one shopping list, so you stop impulse-buying. Works offline. iPhone.">
   <meta property="og:image" content="https://nakakei6439.github.io/kondate-cart/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="KondateCart weekly meal planner showing seven dinners planned and one shopping list">
+  <meta property="og:image:alt" content="KondateCart weekly meal planner with breakfast, lunch and dinner and one shopping list">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="KondateCart — Plan the week's meals, the shopping list builds itself">
-  <meta name="twitter:description" content="Plan your dinners once. KondateCart turns them into one shopping list, so you stop impulse-buying at the supermarket. Fully offline. iPhone.">
+  <meta name="twitter:description" content="Plan your week's meals, from dinner to breakfast and lunch. KondateCart turns them into one shopping list, so you stop impulse-buying. Works offline. iPhone.">
   <meta name="twitter:image" content="https://nakakei6439.github.io/kondate-cart/assets/og.png">
 
   <style>
@@ -278,10 +278,7 @@
     <!-- アプリ説明 -->
     <div class="section-card">
       <p class="section-label" data-i18n="aboutLabel">このアプリについて</p>
-      <p class="description" data-i18n="aboutDesc">
-        「献立カート」は、週の献立をあらかじめ決めておくことで、スーパーでの衝動買いをなくす献立管理アプリです。
-        献立を登録すると必要な食材だけが買い物リストに自動で追加されるので、余分な食材を買わず、食品ロスも減らせます。
-      </p>
+      <p class="description" data-i18n="aboutDesc">「献立カート」は、週の献立を先に決めて、スーパーでの衝動買いをなくす献立管理アプリです。晩ごはんだけでも、朝・昼・晩でも登録でき、献立の材料がそのまま買い物リストになります。必要なものだけを買えるので、食品ロスも減らせます。</p>
     </div>
 
     <!-- 機能 -->
@@ -291,57 +288,71 @@
         <li>
           <div class="feature-icon">📅</div>
           <div class="feature-text">
-            <strong data-i18n="f1t">週間献立カレンダー</strong>
-            <span data-i18n="f1d">1週間の夕食を曜日ごとに登録。1日に複数の料理も可能</span>
+            <strong data-i18n="f1t">朝・昼・晩の週間献立</strong>
+            <span data-i18n="f1d">曜日ごとに料理を登録。朝・昼・晩は設定でオン／オフできます（無料）。長押しドラッグで曜日の入れ替え、サイコロで空いた曜日におまかせ入力</span>
+          </div>
+        </li>
+        <li>
+          <div class="feature-icon">👆</div>
+          <div class="feature-text">
+            <strong data-i18n="f2t">料理を選ぶだけの献立入力</strong>
+            <span data-i18n="f2d">登録した料理をタップして選ぶだけ。検索、分類の絞り込み、並び順（最近作った順・しばらく作ってない順・あいうえお順）、メモ、前後の曜日への移動ができます</span>
+          </div>
+        </li>
+        <li>
+          <div class="feature-icon">🏷️</div>
+          <div class="feature-text">
+            <strong data-i18n="f3t">分類とかわいい料理の絵</strong>
+            <span data-i18n="f3d">和食・洋食・麺類など19の分類を料理に付けられます（複数可）。分類を付けると、履歴で料理名の前に絵が表示されます（朝・昼・晩を使わないときは献立でも）</span>
           </div>
         </li>
         <li>
           <div class="feature-icon">🛒</div>
           <div class="feature-text">
-            <strong data-i18n="f2t">買い物リストの自動生成</strong>
-            <span data-i18n="f2d">献立から食材を自動集計。買い物リストに含める週（今週・来週・再来週）を選べます</span>
+            <strong data-i18n="f4t">買い物リストの自動作成</strong>
+            <span data-i18n="f4d">献立の材料を自動でまとめ、食材アイコンと使う料理名を表示。対象の週（今週・来週・再来週）を選べ、手動追加・個数の編集・削除や購入済みの取り消しもできます</span>
           </div>
         </li>
         <li>
           <div class="feature-icon">📖</div>
           <div class="feature-text">
-            <strong data-i18n="f3t">料理履歴</strong>
-            <span data-i18n="f3d">過去に作った料理をワンタップで再利用。献立のマンネリを防止</span>
-          </div>
-        </li>
-        <li>
-          <div class="feature-icon">📶</div>
-          <div class="feature-text">
-            <strong data-i18n="f4t">完全オフライン対応</strong>
-            <span data-i18n="f4d">通信不要。電波が混んだ店内でも問題なく動作</span>
-          </div>
-        </li>
-        <li>
-          <div class="feature-icon">🌐</div>
-          <div class="feature-text">
-            <strong data-i18n="f5t">8言語対応</strong>
-            <span data-i18n="f5d">日本語・英語・スペイン語・中国語（簡体字・繁体字）・フランス語・ドイツ語・韓国語</span>
-          </div>
-        </li>
-        <li>
-          <div class="feature-icon">💾</div>
-          <div class="feature-text">
-            <strong data-i18n="f6t">バックアップ＆復元</strong>
-            <span data-i18n="f6d">データをJSONファイルで書き出し・復元。機種変更にも対応</span>
+            <strong data-i18n="f5t">料理の履歴</strong>
+            <span data-i18n="f5d">一度登録した料理は次からタップで再利用。名前で検索、並べ替え、複数の料理にまとめて分類付けができます</span>
           </div>
         </li>
         <li>
           <div class="feature-icon">📱</div>
           <div class="feature-text">
-            <strong data-i18n="f7t">ホーム画面ウィジェット</strong>
-            <span data-i18n="f7d">今日／明日の献立をホーム画面で確認。Small・Medium・Large の3サイズ対応</span>
+            <strong data-i18n="f6t">ホーム画面ウィジェット</strong>
+            <span data-i18n="f6d">今日の献立をホーム画面で確認（Small・Medium・Large。Large は明日も表示）。色は選んだデザインに合わせて変わります</span>
           </div>
         </li>
         <li>
-          <div class="feature-icon">🌓</div>
+          <div class="feature-icon">🎨</div>
           <div class="feature-text">
-            <strong data-i18n="f8t">ダークモード対応</strong>
-            <span data-i18n="f8d">iOS のシステム設定に追従。夜の買い物中でも見やすい配色</span>
+            <strong data-i18n="f7t">選べるデザインと外観</strong>
+            <span data-i18n="f7d">システム・ライト・ダークを選べます。デザインは「ナチュラル・あたたか」と「クリーン・ミニマル」（プラス）</span>
+          </div>
+        </li>
+        <li>
+          <div class="feature-icon">📶</div>
+          <div class="feature-text">
+            <strong data-i18n="f8t">完全オフライン対応</strong>
+            <span data-i18n="f8d">通信不要。アカウント登録もログインも不要で、電波が混んだ店内でも使えます</span>
+          </div>
+        </li>
+        <li>
+          <div class="feature-icon">💾</div>
+          <div class="feature-text">
+            <strong data-i18n="f9t">バックアップ＆復元</strong>
+            <span data-i18n="f9d">iCloud に自動バックアップ。JSON ファイルの書き出し・読み込みもでき、機種変更にも対応</span>
+          </div>
+        </li>
+        <li>
+          <div class="feature-icon">🌐</div>
+          <div class="feature-text">
+            <strong data-i18n="f10t">8言語対応</strong>
+            <span data-i18n="f10d">日本語・英語・スペイン語・中国語（簡体字・繁体字）・フランス語・ドイツ語・韓国語</span>
           </div>
         </li>
       </ul>
@@ -352,25 +363,25 @@
       <p class="section-label" data-i18n="screenshotsLabel">スクリーンショット</p>
       <div class="screenshots">
         <img src="./assets/screenshots/ja/01.png" data-i18n-src="./assets/screenshots/{lang}/01.png"
-             data-i18n-alt="f1t" alt="週間献立カレンダー" width="600" height="1300" loading="lazy">
+             data-i18n-alt="s1" alt="朝・昼・晩の料理が並ぶ1週間の献立画面" width="600" height="1300" loading="lazy">
         <img src="./assets/screenshots/ja/02.png" data-i18n-src="./assets/screenshots/{lang}/02.png"
-             data-i18n-alt="f2t" alt="買い物リストの自動生成" width="600" height="1300" loading="lazy">
+             data-i18n-alt="s2" alt="食材アイコン付きの買い物リスト" width="600" height="1300" loading="lazy">
         <img src="./assets/screenshots/ja/03.png" data-i18n-src="./assets/screenshots/{lang}/03.png"
-             data-i18n-alt="f7t" alt="ホーム画面ウィジェット" width="600" height="1300" loading="lazy">
+             data-i18n-alt="s3" alt="材料と分類を入れる料理の編集画面" width="600" height="1300" loading="lazy">
         <img src="./assets/screenshots/ja/04.png" data-i18n-src="./assets/screenshots/{lang}/04.png"
-             data-i18n-alt="f2t" alt="買い物リストの自動生成" width="600" height="1300" loading="lazy">
+             data-i18n-alt="s4" alt="ライトとダークのデザインを並べた献立画面" width="600" height="1300" loading="lazy">
         <img src="./assets/screenshots/ja/05.png" data-i18n-src="./assets/screenshots/{lang}/05.png"
-             data-i18n-alt="f3t" alt="料理履歴" width="600" height="1300" loading="lazy">
+             data-i18n-alt="s5" alt="今日と明日の献立を表示するホーム画面ウィジェット" width="600" height="1300" loading="lazy">
         <img src="./assets/screenshots/ja/06.png" data-i18n-src="./assets/screenshots/{lang}/06.png"
-             data-i18n-alt="featuresLabel" alt="主な機能" width="600" height="1300" loading="lazy">
+             data-i18n-alt="s6" alt="料理の履歴画面" width="600" height="1300" loading="lazy">
       </div>
     </div>
 
     <!-- プレミアム -->
     <div class="premium-card">
-      <p class="section-label" data-i18n="premiumLabel">プレミアム</p>
-      <p class="premium-title" data-i18n="premiumTitle">広告なしで快適に</p>
-      <p class="premium-desc" data-i18n="premiumDesc">一度の購入でアプリ内広告を永続的に非表示にします。サブスクリプションではありません。</p>
+      <p class="section-label" data-i18n="premiumLabel">プラス</p>
+      <p class="premium-title" data-i18n="premiumTitle">広告なしで、もっと自分好みに</p>
+      <p class="premium-desc" data-i18n="premiumDesc">一度の購入で、広告の非表示、デザイン「クリーン・ミニマル」、色つきの食材アイコン、料理の絵の選択（分類を2つ以上付けた料理）が使えます。サブスクリプションではありません。以前に広告の非表示を購入した方は、そのままプラスをお使いいただけます。</p>
       <span class="premium-price" data-i18n="premiumPrice">¥480 買い切り</span>
     </div>
 
@@ -423,20 +434,38 @@
         tagline: "週の献立を決めて、衝動買いをなくす",
         downloadBtn: "App Store でダウンロード",
         aboutLabel: "このアプリについて",
-        aboutDesc: "「献立カート」は、週の献立をあらかじめ決めておくことで、スーパーでの衝動買いをなくす献立管理アプリです。献立を登録すると必要な食材だけが買い物リストに自動で追加されるので、余分な食材を買わず、食品ロスも減らせます。",
+        aboutDesc: "「献立カート」は、週の献立を先に決めて、スーパーでの衝動買いをなくす献立管理アプリです。晩ごはんだけでも、朝・昼・晩でも登録でき、献立の材料がそのまま買い物リストになります。必要なものだけを買えるので、食品ロスも減らせます。",
         featuresLabel: "主な機能",
         screenshotsLabel: "スクリーンショット",
-        f1t: "週間献立カレンダー", f1d: "1週間の夕食を曜日ごとに登録。1日に複数の料理も可能",
-        f2t: "買い物リストの自動生成", f2d: "献立から食材を自動集計。買い物リストに含める週（今週・来週・再来週）を選べます",
-        f3t: "料理履歴", f3d: "過去に作った料理をワンタップで再利用。献立のマンネリを防止",
-        f4t: "完全オフライン対応", f4d: "通信不要。電波が混んだ店内でも問題なく動作",
-        f5t: "8言語対応", f5d: "日本語・英語・スペイン語・中国語（簡体字・繁体字）・フランス語・ドイツ語・韓国語",
-        f6t: "バックアップ＆復元", f6d: "データをJSONファイルで書き出し・復元。機種変更にも対応",
-        f7t: "ホーム画面ウィジェット", f7d: "今日／明日の献立をホーム画面で確認。Small・Medium・Large の3サイズ対応",
-        f8t: "ダークモード対応", f8d: "iOS のシステム設定に追従。夜の買い物中でも見やすい配色",
-        premiumLabel: "プレミアム",
-        premiumTitle: "広告なしで快適に",
-        premiumDesc: "一度の購入でアプリ内広告を永続的に非表示にします。サブスクリプションではありません。",
+        f1t: "朝・昼・晩の週間献立",
+        f1d: "曜日ごとに料理を登録。朝・昼・晩は設定でオン／オフできます（無料）。長押しドラッグで曜日の入れ替え、サイコロで空いた曜日におまかせ入力",
+        f2t: "料理を選ぶだけの献立入力",
+        f2d: "登録した料理をタップして選ぶだけ。検索、分類の絞り込み、並び順（最近作った順・しばらく作ってない順・あいうえお順）、メモ、前後の曜日への移動ができます",
+        f3t: "分類とかわいい料理の絵",
+        f3d: "和食・洋食・麺類など19の分類を料理に付けられます（複数可）。分類を付けると、履歴で料理名の前に絵が表示されます（朝・昼・晩を使わないときは献立でも）",
+        f4t: "買い物リストの自動作成",
+        f4d: "献立の材料を自動でまとめ、食材アイコンと使う料理名を表示。対象の週（今週・来週・再来週）を選べ、手動追加・個数の編集・削除や購入済みの取り消しもできます",
+        f5t: "料理の履歴",
+        f5d: "一度登録した料理は次からタップで再利用。名前で検索、並べ替え、複数の料理にまとめて分類付けができます",
+        f6t: "ホーム画面ウィジェット",
+        f6d: "今日の献立をホーム画面で確認（Small・Medium・Large。Large は明日も表示）。色は選んだデザインに合わせて変わります",
+        f7t: "選べるデザインと外観",
+        f7d: "システム・ライト・ダークを選べます。デザインは「ナチュラル・あたたか」と「クリーン・ミニマル」（プラス）",
+        f8t: "完全オフライン対応",
+        f8d: "通信不要。アカウント登録もログインも不要で、電波が混んだ店内でも使えます",
+        f9t: "バックアップ＆復元",
+        f9d: "iCloud に自動バックアップ。JSON ファイルの書き出し・読み込みもでき、機種変更にも対応",
+        f10t: "8言語対応",
+        f10d: "日本語・英語・スペイン語・中国語（簡体字・繁体字）・フランス語・ドイツ語・韓国語",
+        s1: "朝・昼・晩の料理が並ぶ1週間の献立画面",
+        s2: "食材アイコン付きの買い物リスト",
+        s3: "材料と分類を入れる料理の編集画面",
+        s4: "ライトとダークのデザインを並べた献立画面",
+        s5: "今日と明日の献立を表示するホーム画面ウィジェット",
+        s6: "料理の履歴画面",
+        premiumLabel: "プラス",
+        premiumTitle: "広告なしで、もっと自分好みに",
+        premiumDesc: "一度の購入で、広告の非表示、デザイン「クリーン・ミニマル」、色つきの食材アイコン、料理の絵の選択（分類を2つ以上付けた料理）が使えます。サブスクリプションではありません。以前に広告の非表示を購入した方は、そのままプラスをお使いいただけます。",
         premiumPrice: "¥480 買い切り",
         supportLabel: "サポート",
         reviewLink: "レビューを書く",
@@ -451,20 +480,38 @@
         tagline: "Plan your week's meals and stop impulse buying",
         downloadBtn: "Download on the App Store",
         aboutLabel: "About This App",
-        aboutDesc: "KondateCart is a meal planning app that stops impulse buys at the supermarket by having you plan your weekly meals ahead of time. Once you add your meals, only the ingredients you need are automatically added to your shopping list — so you never buy extra and waste less food.",
+        aboutDesc: "KondateCart is a meal planning app that helps you stop impulse buying by deciding your week's meals in advance. Plan just dinner, or breakfast, lunch and dinner, and the ingredients become your shopping list. You buy only what you need and waste less food.",
         featuresLabel: "Key Features",
         screenshotsLabel: "Screenshots",
-        f1t: "Weekly Meal Calendar", f1d: "Plan dinner for each day of the week. Add multiple dishes per day",
-        f2t: "Automatic Shopping List", f2d: "Ingredients are tallied automatically from your meal plan. Choose which weeks to include (this week, next week, the week after)",
-        f3t: "Dish History", f3d: "Reuse dishes you've made before with one tap. Keep your meals from getting repetitive",
-        f4t: "Fully Offline", f4d: "No network needed — works reliably even in a crowded store with weak signal",
-        f5t: "8 Languages", f5d: "Japanese, English, Spanish, Chinese (Simplified & Traditional), French, German, Korean",
-        f6t: "Backup & Restore", f6d: "Export and restore your data as a JSON file. Works across device changes",
-        f7t: "Home Screen Widget", f7d: "See today's and tomorrow's meals on your Home Screen. Small, Medium, and Large sizes",
-        f8t: "Dark Mode", f8d: "Follows your iOS system setting for easy viewing during evening shopping",
-        premiumLabel: "Premium",
-        premiumTitle: "Go Ad-Free",
-        premiumDesc: "Remove in-app ads permanently with a single purchase. Not a subscription.",
+        f1t: "Weekly plan with breakfast, lunch and dinner",
+        f1d: "Add dishes for each day. Breakfast, lunch and dinner can be switched on or off in Settings (free). Long-press and drag to swap days, or roll the dice to fill empty days",
+        f2t: "Pick dishes to plan",
+        f2d: "Just tap saved dishes. Search, filter by category, sort (recently made, not made for a while, alphabetical), add a note and move to the previous or next day",
+        f3t: "Categories and dish pictures",
+        f3d: "Tag dishes with 19 categories such as Japanese, Western or noodles (more than one allowed). A tagged dish shows a picture before its name in History (and on the meal plan when you don't use breakfast, lunch & dinner)",
+        f4t: "Automatic shopping list",
+        f4d: "Ingredients from your plan are combined, shown with an icon and the dishes that use them. Choose which weeks to include, add items by hand, edit amounts, and undo deleted or purchased items",
+        f5t: "Dish history",
+        f5d: "Saved dishes can be reused with a tap. Search by name, sort, and add categories to several dishes at once",
+        f6t: "Home Screen widget",
+        f6d: "See today's meals on your Home Screen (Small, Medium and Large; Large also shows tomorrow). Colors follow the design you choose",
+        f7t: "Designs and appearance",
+        f7d: "Choose System, Light or Dark. Designs: Natural Warm, and Clean Minimal (Plus)",
+        f8t: "Fully offline",
+        f8d: "No network needed, no account and no sign-in. Works even in a crowded store with weak signal",
+        f9t: "Backup & restore",
+        f9d: "Automatic backup to iCloud, plus export and import as a JSON file, so you can move to a new device",
+        f10t: "8 languages",
+        f10d: "Japanese, English, Spanish, Chinese (Simplified & Traditional), French, German, Korean",
+        s1: "Weekly plan showing breakfast, lunch and dinner",
+        s2: "Shopping list with ingredient icons",
+        s3: "Dish editing screen with ingredients and categories",
+        s4: "Meal plan shown in light and dark designs",
+        s5: "Home Screen widget with today's and tomorrow's meals",
+        s6: "Dish history screen",
+        premiumLabel: "Plus",
+        premiumTitle: "No ads, and more ways to make it yours",
+        premiumDesc: "One purchase gives you no ads, the Clean Minimal design, color ingredient icons and your choice of dish picture (for dishes with two or more categories). Not a subscription. If you already removed ads, you have Plus.",
         premiumPrice: "One-time Purchase",
         supportLabel: "Support",
         reviewLink: "Write a Review",
@@ -479,20 +526,38 @@
         tagline: "Planifica tus comidas semanales y evita las compras impulsivas",
         downloadBtn: "Descargar en App Store",
         aboutLabel: "Sobre esta app",
-        aboutDesc: "«MenúCarrito» es una app de planificación de comidas que evita las compras impulsivas en el supermercado al dejarte planificar tus comidas semanales con antelación. Al añadir tus comidas, solo los ingredientes que necesitas se agregan automáticamente a tu lista de compras, por lo que no compras de más ni desperdicias comida.",
+        aboutDesc: "MenúCarrito es una app de menús que te ayuda a evitar las compras impulsivas decidiendo las comidas de la semana con antelación. Planifica solo la cena, o desayuno, comida y cena, y los ingredientes se convierten en tu lista de compras. Compras solo lo necesario y desperdicias menos comida.",
         featuresLabel: "Funciones principales",
         screenshotsLabel: "Capturas de pantalla",
-        f1t: "Calendario semanal de comidas", f1d: "Planifica la cena de cada día de la semana. Puedes añadir varios platos por día",
-        f2t: "Lista de compras automática", f2d: "Los ingredientes se calculan automáticamente desde tu menú. Elige qué semanas incluir (esta semana, la próxima, la siguiente)",
-        f3t: "Historial de platos", f3d: "Reutiliza platos que ya has preparado con un toque. Evita la monotonía en tus comidas",
-        f4t: "Totalmente sin conexión", f4d: "No requiere internet. Funciona sin problemas incluso con mala señal en la tienda",
-        f5t: "8 idiomas", f5d: "Japonés, inglés, español, chino (simplificado y tradicional), francés, alemán, coreano",
-        f6t: "Copia de seguridad y restauración", f6d: "Exporta y restaura tus datos como archivo JSON. Funciona al cambiar de dispositivo",
-        f7t: "Widget de pantalla de inicio", f7d: "Consulta las comidas de hoy y mañana desde la pantalla de inicio. Tamaños pequeño, mediano y grande",
-        f8t: "Modo oscuro", f8d: "Se adapta a la configuración del sistema iOS, ideal para comprar de noche",
-        premiumLabel: "Premium",
-        premiumTitle: "Disfruta sin anuncios",
-        premiumDesc: "Elimina los anuncios de la app de forma permanente con una sola compra. No es una suscripción.",
+        f1t: "Menú semanal con desayuno, comida y cena",
+        f1d: "Añade platillos a cada día. Desayuno, comida y cena se activan o desactivan en Ajustes (gratis). Mantén pulsado y arrastra para intercambiar días, o usa el dado para rellenar los días vacíos",
+        f2t: "Planifica eligiendo platillos",
+        f2d: "Solo toca los platillos guardados. Busca, filtra por categoría, ordena (hechos recientemente, hace tiempo que no, alfabético), añade una nota y pasa al día anterior o siguiente",
+        f3t: "Categorías y dibujos de platillos",
+        f3d: "Asigna 19 categorías, como japonesa, occidental o fideos (puedes elegir varias). Cada platillo con categoría muestra un dibujo antes del nombre en el historial (y en el menú si no usas desayuno, comida y cena)",
+        f4t: "Lista de compras automática",
+        f4d: "Los ingredientes del menú se juntan y muestran los platillos que los usan. Elige las semanas, añade artículos, edita cantidades y deshaz eliminados o comprados",
+        f5t: "Historial de platillos",
+        f5d: "Los platillos guardados se reutilizan con un toque. Busca por nombre, ordena y asigna categorías a varios a la vez",
+        f6t: "Widget de pantalla de inicio",
+        f6d: "Consulta las comidas de hoy en la pantalla de inicio (pequeño, mediano y grande; el grande muestra también mañana). Los colores siguen el diseño elegido",
+        f7t: "Diseños y apariencia",
+        f7d: "Elige Sistema, Claro u Oscuro. Diseños: Natural y cálido, y Limpio y minimalista (Plus)",
+        f8t: "Totalmente sin conexión",
+        f8d: "Sin internet, sin cuenta ni registro. Funciona incluso con mala señal en la tienda",
+        f9t: "Copia de seguridad y restauración",
+        f9d: "Copia automática en iCloud, además de exportar e importar un archivo JSON para cambiar de dispositivo",
+        f10t: "8 idiomas",
+        f10d: "Japonés, inglés, español, chino (simplificado y tradicional), francés, alemán y coreano",
+        s1: "Menú semanal con desayuno, comida y cena",
+        s2: "Lista de compras que indica los platillos que usan cada ingrediente",
+        s3: "Edición de un platillo con ingredientes y categorías",
+        s4: "Menú en diseño claro y oscuro",
+        s5: "Widget con las comidas de hoy y mañana",
+        s6: "Pantalla de historial de platillos",
+        premiumLabel: "Plus",
+        premiumTitle: "Sin anuncios y más a tu gusto",
+        premiumDesc: "Con una sola compra: sin anuncios, el diseño Limpio y minimalista y elegir el dibujo del platillo (si tiene dos o más categorías). No es una suscripción. Si ya quitaste los anuncios, ya tienes Plus.",
         premiumPrice: "Compra única",
         supportLabel: "Soporte",
         reviewLink: "Escribir una reseña",
@@ -507,20 +572,38 @@
         tagline: "提前规划本周菜单，告别冲动消费",
         downloadBtn: "在 App Store 下载",
         aboutLabel: "关于此App",
-        aboutDesc: "「菜单购物车」是一款通过提前规划本周菜单来避免超市冲动消费的菜单管理App。登记菜单后，所需食材会自动添加到购物清单中，不会多买，也能减少食物浪费。",
+        aboutDesc: "「菜单购物车」是一款提前定好一周菜单、避免超市冲动消费的菜单管理App。可以只排晚餐，也可以排早餐、午餐和晚餐，菜单里的食材会直接变成购物清单。只买需要的东西，也能减少食物浪费。",
         featuresLabel: "主要功能",
         screenshotsLabel: "截图",
-        f1t: "每周菜单日历", f1d: "按星期登记每天的晚餐，一天也可以登记多道菜",
-        f2t: "自动生成购物清单", f2d: "根据菜单自动汇总食材。可选择购物清单包含的周（本周、下周、下下周）",
-        f3t: "菜肴历史", f3d: "一键复用做过的菜肴，避免菜单千篇一律",
-        f4t: "完全离线可用", f4d: "无需联网，即使在信号不好的店内也能正常使用",
-        f5t: "支持8种语言", f5d: "日语、英语、西班牙语、中文（简体和繁体）、法语、德语、韩语",
-        f6t: "备份与还原", f6d: "可将数据导出为 JSON 文件并还原，换机时也能使用",
-        f7t: "主屏幕小组件", f7d: "在主屏幕查看今天／明天的菜单，支持小、中、大三种尺寸",
-        f8t: "深色模式", f8d: "跟随 iOS 系统设置，夜间购物也清晰易读",
-        premiumLabel: "高级版",
-        premiumTitle: "无广告，体验更舒适",
-        premiumDesc: "一次购买即可永久隐藏App内广告，非订阅制。",
+        f1t: "早午晚的每周菜单",
+        f1d: "按天登记菜品。早午晚可在设置中开启或关闭（免费）。长按拖动可交换日期，掷骰子可随机填满空着的日子",
+        f2t: "点选菜品即可排菜单",
+        f2d: "点一下已登记的菜即可。支持搜索、按分类筛选、排序（最近做过的、很久没做的、五十音顺）、备注，并可切换到前后一天",
+        f3t: "分类与菜品插画",
+        f3d: "可为菜品添加日式、西式、面类等19个分类（可多选）。添加分类后，历史记录中菜名前会显示插画（不使用早・午・晚时，菜单中也会显示）",
+        f4t: "自动生成购物清单",
+        f4d: "自动汇总菜单中的食材，并显示使用它的菜名。可选择包含的周，手动添加、修改数量，删除或已购买也能撤销",
+        f5t: "菜品历史",
+        f5d: "登记过的菜下次一点即可复用。可按名称搜索、排序，并一次为多道菜添加分类",
+        f6t: "主屏幕小组件",
+        f6d: "在主屏幕查看今天的菜单（小、中、大三种尺寸，大号还显示明天）。颜色随所选设计变化",
+        f7t: "可选设计与外观",
+        f7d: "可选跟随系统、浅色或深色。设计有「自然·温暖」和「简洁·极简」（Plus）",
+        f8t: "完全离线可用",
+        f8d: "无需联网，无需注册和登录，即使在信号不好的店内也能使用",
+        f9t: "备份与还原",
+        f9d: "自动备份到 iCloud，也可导出、导入 JSON 文件，换机也能使用",
+        f10t: "支持8种语言",
+        f10d: "日语、英语、西班牙语、中文（简体和繁体）、法语、德语、韩语",
+        s1: "显示早午晚菜品的一周菜单画面",
+        s2: "标注所用菜名的购物清单",
+        s3: "填写食材和分类的菜品编辑画面",
+        s4: "浅色与深色设计的菜单画面",
+        s5: "显示今天和明天菜单的主屏幕小组件",
+        s6: "菜品历史画面",
+        premiumLabel: "Plus",
+        premiumTitle: "无广告，更合你心意",
+        premiumDesc: "一次购买即可去除广告，并使用「简洁·极简」设计、自选菜品插画（适用于添加了两个以上分类的菜品）。非订阅制。此前购买过去除广告的用户可直接使用 Plus。",
         premiumPrice: "买断制",
         supportLabel: "支持与帮助",
         reviewLink: "撰写评价",
@@ -535,20 +618,38 @@
         tagline: "提前規劃本週菜單，告別衝動購物",
         downloadBtn: "在 App Store 下載",
         aboutLabel: "關於此App",
-        aboutDesc: "「菜單購物車」是一款透過提前規劃本週菜單來避免在超市衝動購物的菜單管理App。登錄菜單後，所需食材會自動加入購物清單，不會多買，也能減少食物浪費。",
+        aboutDesc: "「菜單購物車」是一款提前訂好一週菜單、避免在超市衝動購物的菜單管理App。可以只排晚餐，也可以排早餐、午餐和晚餐，菜單裡的食材會直接變成購物清單。只買需要的東西，也能減少食物浪費。",
         featuresLabel: "主要功能",
         screenshotsLabel: "截圖",
-        f1t: "每週菜單行事曆", f1d: "依星期登錄每天的晚餐，一天也可以登錄多道菜色",
-        f2t: "自動產生購物清單", f2d: "根據菜單自動彙總食材。可選擇購物清單包含的週（本週、下週、下下週）",
-        f3t: "菜色歷史", f3d: "一鍵重複使用做過的菜色，避免菜單一成不變",
-        f4t: "完全離線可用", f4d: "無需連網，即使在訊號不佳的店內也能正常運作",
-        f5t: "支援8種語言", f5d: "日語、英語、西班牙語、中文（簡體與繁體）、法語、德語、韓語",
-        f6t: "備份與還原", f6d: "可將資料匯出為 JSON 檔並還原，換機時也能使用",
-        f7t: "主畫面小工具", f7d: "在主畫面查看今天／明天的菜單，支援小、中、大三種尺寸",
-        f8t: "深色模式", f8d: "跟隨 iOS 系統設定，夜間購物也清晰好讀",
-        premiumLabel: "高級版",
-        premiumTitle: "無廣告，體驗更舒適",
-        premiumDesc: "一次購買即可永久隱藏App內廣告，非訂閱制。",
+        f1t: "早午晚的每週菜單",
+        f1d: "依日期登錄菜色。早午晚可在設定中開啟或關閉（免費）。長按拖曳可交換日期，擲骰子可隨機填入空著的日子",
+        f2t: "點選菜色即可排菜單",
+        f2d: "點一下已登錄的菜即可。支援搜尋、依分類篩選、排序（最近做過的、很久沒做的、五十音順）、備註，並可切換到前後一天",
+        f3t: "分類與菜色插畫",
+        f3d: "可為菜色加入日式、西式、麵類等19個分類（可複選）。加入分類後，歷史記錄中菜名前會顯示插畫（不使用早・午・晚時，菜單中也會顯示）",
+        f4t: "自動產生購物清單",
+        f4d: "自動彙整菜單中的食材，並顯示使用它的菜名。可選擇包含的週，手動新增、修改數量，刪除或已購買也能復原",
+        f5t: "菜色歷史",
+        f5d: "登錄過的菜下次一點即可重複使用。可依名稱搜尋、排序，並一次為多道菜加入分類",
+        f6t: "主畫面小工具",
+        f6d: "在主畫面查看今天的菜單（小、中、大三種尺寸，大尺寸還顯示明天）。顏色隨所選設計變化",
+        f7t: "可選設計與外觀",
+        f7d: "可選跟隨系統、淺色或深色。設計有「自然·溫暖」和「簡約·極簡」（Plus）",
+        f8t: "完全離線可用",
+        f8d: "無需連網，無需註冊和登入，即使在訊號不佳的店內也能使用",
+        f9t: "備份與還原",
+        f9d: "自動備份到 iCloud，也可匯出、匯入 JSON 檔案，換機也能使用",
+        f10t: "支援8種語言",
+        f10d: "日語、英語、西班牙語、中文（簡體與繁體）、法語、德語、韓語",
+        s1: "顯示早午晚菜色的一週菜單畫面",
+        s2: "標示所用菜名的購物清單",
+        s3: "填寫食材和分類的菜色編輯畫面",
+        s4: "淺色與深色設計的菜單畫面",
+        s5: "顯示今天和明天菜單的主畫面小工具",
+        s6: "菜色歷史畫面",
+        premiumLabel: "Plus",
+        premiumTitle: "無廣告，更合你心意",
+        premiumDesc: "一次購買即可移除廣告，並使用「簡約·極簡」設計、自選菜色插畫（適用於加入兩個以上分類的菜色）。非訂閱制。先前購買過移除廣告的使用者可直接使用 Plus。",
         premiumPrice: "買斷制",
         supportLabel: "支援與協助",
         reviewLink: "撰寫評論",
@@ -563,20 +664,38 @@
         tagline: "일주일 식단을 미리 정하고, 충동구매를 없애세요",
         downloadBtn: "App Store에서 다운로드",
         aboutLabel: "앱 소개",
-        aboutDesc: "'식단카트'는 일주일치 식단을 미리 정해두어 마트에서의 충동구매를 없애주는 식단 관리 앱입니다. 식단을 등록하면 필요한 재료만 자동으로 장보기 목록에 추가되어, 불필요한 재료 구매와 음식물 낭비를 줄일 수 있습니다.",
+        aboutDesc: "'식단카트'는 일주일 식단을 미리 정해 마트에서의 충동구매를 없애주는 식단 관리 앱입니다. 저녁만 넣어도 되고 아침·점심·저녁을 모두 넣어도 되며, 식단의 재료가 그대로 장보기 목록이 됩니다. 필요한 것만 사서 음식물 낭비도 줄일 수 있어요.",
         featuresLabel: "주요 기능",
         screenshotsLabel: "스크린샷",
-        f1t: "주간 식단 캘린더", f1d: "요일별로 저녁 식단을 등록하세요. 하루에 여러 요리도 등록 가능",
-        f2t: "장보기 목록 자동 생성", f2d: "식단에서 재료를 자동으로 집계. 장보기 목록에 포함할 주(이번 주·다음 주·다다음 주)를 선택할 수 있습니다",
-        f3t: "요리 히스토리", f3d: "예전에 만든 요리를 한 번의 탭으로 재사용. 식단이 단조로워지는 것을 방지",
-        f4t: "완전 오프라인 지원", f4d: "인터넷 연결 불필요. 신호가 약한 매장 안에서도 문제없이 작동",
-        f5t: "8개 언어 지원", f5d: "일본어, 영어, 스페인어, 중국어(간체자·번체자), 프랑스어, 독일어, 한국어",
-        f6t: "백업 및 복원", f6d: "데이터를 JSON 파일로 내보내기·복원. 기기 변경 시에도 사용 가능",
-        f7t: "홈 화면 위젯", f7d: "오늘／내일 식단을 홈 화면에서 확인. Small·Medium·Large 3가지 크기 지원",
-        f8t: "다크 모드 지원", f8d: "iOS 시스템 설정을 따릅니다. 저녁 장보기 중에도 보기 편한 배색",
-        premiumLabel: "프리미엄",
-        premiumTitle: "광고 없이 쾌적하게",
-        premiumDesc: "한 번의 구매로 앱 내 광고를 영구적으로 숨깁니다. 구독이 아닙니다.",
+        f1t: "아침·점심·저녁 주간 식단",
+        f1d: "요일별로 요리를 등록하세요. 아침·점심·저녁은 설정에서 켜고 끌 수 있습니다(무료). 길게 눌러 끌면 요일을 바꿀 수 있고, 주사위로 빈 요일을 채울 수 있어요",
+        f2t: "골라 넣는 식단 입력",
+        f2d: "저장한 요리를 누르기만 하면 됩니다. 검색, 분류 필터, 정렬(최근 만든 순·오래 안 만든 순·가나다순), 메모, 이전·다음 요일 이동이 가능해요",
+        f3t: "분류와 귀여운 요리 그림",
+        f3d: "일식·양식·면류 등 19가지 분류를 붙일 수 있습니다(여러 개 가능). 분류를 붙이면 기록에서 요리 이름 앞에 그림이 표시돼요(아침·점심·저녁을 사용하지 않을 때는 식단에도 표시)",
+        f4t: "장보기 목록 자동 생성",
+        f4d: "식단의 재료를 자동으로 합치고 사용하는 요리 이름을 보여줍니다. 포함할 주를 고르고, 직접 추가·수량 편집, 삭제와 구매 완료 되돌리기도 가능해요",
+        f5t: "요리 기록",
+        f5d: "한 번 등록한 요리는 다음부터 탭 한 번으로 다시 사용합니다. 이름 검색, 정렬, 여러 요리에 한꺼번에 분류 추가가 가능해요",
+        f6t: "홈 화면 위젯",
+        f6d: "홈 화면에서 오늘 식단을 확인하세요(Small·Medium·Large, Large는 내일도 표시). 색상은 선택한 디자인에 맞춰 바뀝니다",
+        f7t: "고를 수 있는 디자인과 화면 모드",
+        f7d: "시스템·라이트·다크를 선택할 수 있습니다. 디자인은 '내추럴 · 따뜻함'과 '클린 미니멀'(플러스)",
+        f8t: "완전 오프라인 지원",
+        f8d: "인터넷 연결도, 계정 등록이나 로그인도 필요 없습니다. 신호가 약한 매장 안에서도 쓸 수 있어요",
+        f9t: "백업 및 복원",
+        f9d: "iCloud에 자동 백업합니다. JSON 파일로 내보내고 가져올 수도 있어 기기 변경에도 대응해요",
+        f10t: "8개 언어 지원",
+        f10d: "일본어, 영어, 스페인어, 중국어(간체자·번체자), 프랑스어, 독일어, 한국어",
+        s1: "아침·점심·저녁이 보이는 주간 식단 화면",
+        s2: "사용하는 요리 이름이 표시된 장보기 목록",
+        s3: "재료와 분류를 입력하는 요리 편집 화면",
+        s4: "라이트와 다크 디자인의 식단 화면",
+        s5: "오늘과 내일 식단을 보여주는 홈 화면 위젯",
+        s6: "요리 기록 화면",
+        premiumLabel: "플러스",
+        premiumTitle: "광고 없이, 더 내 취향대로",
+        premiumDesc: "한 번의 구매로 광고 제거, '클린 미니멀' 디자인, 요리 그림 선택(분류를 두 개 이상 붙인 요리)을 사용할 수 있습니다. 구독이 아닙니다. 광고 제거를 이미 구매하신 분은 그대로 플러스를 사용할 수 있어요.",
         premiumPrice: "단품 구매",
         supportLabel: "지원",
         reviewLink: "리뷰 작성하기",
@@ -591,20 +710,38 @@
         tagline: "Planifiez vos repas de la semaine et évitez les achats impulsifs",
         downloadBtn: "Télécharger sur l'App Store",
         aboutLabel: "À propos de cette application",
-        aboutDesc: "« MenuPanier » est une application de planification de repas qui évite les achats impulsifs au supermarché en vous permettant de planifier vos repas de la semaine à l'avance. Une fois vos repas ajoutés, seuls les ingrédients nécessaires sont automatiquement ajoutés à votre liste de courses : vous n'achetez plus en trop et gaspillez moins de nourriture.",
+        aboutDesc: "MenuPanier est une application de menus qui vous évite les achats impulsifs en décidant les repas de la semaine à l'avance. Planifiez le dîner seul, ou le petit-déjeuner, le déjeuner et le dîner : les ingrédients deviennent votre liste de courses. Vous n'achetez que le nécessaire et gaspillez moins.",
         featuresLabel: "Fonctionnalités principales",
         screenshotsLabel: "Captures d'écran",
-        f1t: "Calendrier de repas hebdomadaire", f1d: "Planifiez le dîner pour chaque jour de la semaine. Plusieurs plats possibles par jour",
-        f2t: "Liste de courses automatique", f2d: "Les ingrédients sont calculés automatiquement à partir de votre menu. Choisissez les semaines à inclure (cette semaine, la prochaine, celle d'après)",
-        f3t: "Historique des plats", f3d: "Réutilisez en un geste les plats déjà préparés. Évitez la monotonie de vos menus",
-        f4t: "Fonctionne entièrement hors ligne", f4d: "Aucune connexion nécessaire — fonctionne sans problème même avec un mauvais signal en magasin",
-        f5t: "8 langues", f5d: "japonais, anglais, espagnol, chinois (simplifié et traditionnel), français, allemand, coréen",
-        f6t: "Sauvegarde et restauration", f6d: "Exportez et restaurez vos données en fichier JSON. Fonctionne lors d'un changement d'appareil",
-        f7t: "Widget d'écran d'accueil", f7d: "Consultez les repas d'aujourd'hui et de demain depuis l'écran d'accueil. Tailles Small, Medium et Large",
-        f8t: "Mode sombre", f8d: "Suit les réglages système d'iOS, pratique pour faire les courses le soir",
-        premiumLabel: "Premium",
-        premiumTitle: "Profitez sans publicité",
-        premiumDesc: "Supprimez définitivement les publicités in-app avec un seul achat. Ce n'est pas un abonnement.",
+        f1t: "Menu de la semaine : matin, midi et soir",
+        f1d: "Ajoutez des plats à chaque jour. Matin, midi et soir s'activent ou se désactivent dans les Réglages (gratuit). Appui long puis glissez pour échanger deux jours, ou lancez le dé pour remplir les jours vides",
+        f2t: "Planifiez en choisissant vos plats",
+        f2d: "Touchez simplement vos plats enregistrés. Recherche, filtre par catégorie, tri (récents, pas faits depuis longtemps, alphabétique), note et passage au jour précédent ou suivant",
+        f3t: "Catégories et dessins de plats",
+        f3d: "19 catégories (japonaise, occidentale, nouilles…), plusieurs possibles par plat. Un plat classé affiche un dessin devant son nom dans l'historique (et dans le menu si vous n'utilisez pas petit-déj., déjeuner et dîner)",
+        f4t: "Liste de courses automatique",
+        f4d: "Les ingrédients de vos menus sont regroupés, avec les plats concernés. Choisissez les semaines, ajoutez des articles, modifiez les quantités et annulez suppressions ou achats",
+        f5t: "Historique des plats",
+        f5d: "Un plat enregistré se réutilise d'un geste. Recherche par nom, tri et ajout de catégories à plusieurs plats d'un coup",
+        f6t: "Widget d'écran d'accueil",
+        f6d: "Consultez les repas du jour sur l'écran d'accueil (Small, Medium, Large ; Large montre aussi demain). Les couleurs suivent le design choisi",
+        f7t: "Designs et apparence",
+        f7d: "Système, Clair ou Sombre au choix. Designs : Naturel et chaleureux, et Épuré et minimal (Plus)",
+        f8t: "Entièrement hors ligne",
+        f8d: "Sans connexion, sans compte ni inscription. Fonctionne même avec un mauvais signal en magasin",
+        f9t: "Sauvegarde et restauration",
+        f9d: "Sauvegarde iCloud automatique, avec export et import d'un fichier JSON pour changer d'appareil",
+        f10t: "8 langues",
+        f10d: "japonais, anglais, espagnol, chinois (simplifié et traditionnel), français, allemand, coréen",
+        s1: "Menu de la semaine avec matin, midi et soir",
+        s2: "Liste de courses indiquant les plats qui utilisent chaque ingrédient",
+        s3: "Modification d'un plat avec ingrédients et catégories",
+        s4: "Menu en design clair et sombre",
+        s5: "Widget avec les repas d'aujourd'hui et de demain",
+        s6: "Écran de l'historique des plats",
+        premiumLabel: "Plus",
+        premiumTitle: "Sans publicité et plus à votre goût",
+        premiumDesc: "Un seul achat : plus de publicité, le design Épuré et minimal et le choix du dessin du plat (pour les plats à deux catégories ou plus). Pas d'abonnement. Si vous aviez supprimé la publicité, vous avez déjà Plus.",
         premiumPrice: "Achat unique",
         supportLabel: "Assistance",
         reviewLink: "Laisser un avis",
@@ -619,20 +756,38 @@
         tagline: "Planen Sie Ihre Wochenmahlzeiten und vermeiden Sie Spontankäufe",
         downloadBtn: "Im App Store laden",
         aboutLabel: "Über diese App",
-        aboutDesc: "„MenüKorb“ ist eine App zur Essensplanung, die Spontankäufe im Supermarkt verhindert, indem Sie Ihre wöchentlichen Mahlzeiten im Voraus planen. Sobald Sie Ihre Mahlzeiten hinzufügen, werden nur die benötigten Zutaten automatisch zu Ihrer Einkaufsliste hinzugefügt — so kaufen Sie nichts Überflüssiges und verschwenden weniger Lebensmittel.",
+        aboutDesc: "MenüKorb ist eine App zur Essensplanung, die Spontankäufe verhindert, indem Sie die Mahlzeiten der Woche im Voraus festlegen. Planen Sie nur das Abendessen oder Frühstück, Mittag und Abend – aus den Zutaten wird Ihre Einkaufsliste. Sie kaufen nur, was Sie brauchen, und werfen weniger weg.",
         featuresLabel: "Hauptfunktionen",
         screenshotsLabel: "Screenshots",
-        f1t: "Wöchentlicher Menükalender", f1d: "Planen Sie das Abendessen für jeden Wochentag. Mehrere Gerichte pro Tag möglich",
-        f2t: "Automatische Einkaufsliste", f2d: "Zutaten werden automatisch aus Ihrem Menüplan zusammengestellt. Wählen Sie, welche Wochen einbezogen werden (diese, nächste, übernächste Woche)",
-        f3t: "Gerichteverlauf", f3d: "Bereits zubereitete Gerichte mit einem Tipp wiederverwenden. Beugt Eintönigkeit im Speiseplan vor",
-        f4t: "Vollständig offline nutzbar", f4d: "Keine Internetverbindung nötig — funktioniert zuverlässig auch bei schlechtem Empfang im Laden",
-        f5t: "8 Sprachen", f5d: "Japanisch, Englisch, Spanisch, Chinesisch (vereinfacht und traditionell), Französisch, Deutsch, Koreanisch",
-        f6t: "Sicherung & Wiederherstellung", f6d: "Daten als JSON-Datei exportieren und wiederherstellen. Funktioniert auch bei Gerätewechsel",
-        f7t: "Homescreen-Widget", f7d: "Heutige und morgige Mahlzeiten direkt auf dem Homescreen sehen. In den Größen Small, Medium und Large",
-        f8t: "Dunkelmodus", f8d: "Folgt der iOS-Systemeinstellung — gut lesbar auch beim abendlichen Einkauf",
-        premiumLabel: "Premium",
-        premiumTitle: "Werbefrei genießen",
-        premiumDesc: "Entfernen Sie In-App-Werbung dauerhaft mit einem einmaligen Kauf. Kein Abonnement.",
+        f1t: "Wochenplan mit Frühstück, Mittag und Abend",
+        f1d: "Tragen Sie für jeden Tag Gerichte ein. Frühstück, Mittag und Abend lassen sich in den Einstellungen ein- oder ausschalten (kostenlos). Tage per langem Drücken und Ziehen tauschen, leere Tage per Würfel füllen",
+        f2t: "Planen per Antippen",
+        f2d: "Gespeicherte Gerichte einfach antippen. Suchen, nach Kategorie filtern, sortieren (zuletzt gekocht, lange nicht gekocht, alphabetisch), Notiz hinzufügen und zum Vor- oder Folgetag wechseln",
+        f3t: "Kategorien und Gericht-Bilder",
+        f3d: "19 Kategorien wie japanisch, westlich oder Nudeln (auch mehrere pro Gericht). Gerichte mit Kategorie bekommen im Verlauf ein Bild vor dem Namen (ohne Frühstück, Mittag & Abend auch im Menüplan)",
+        f4t: "Automatische Einkaufsliste",
+        f4d: "Zutaten aus dem Plan werden zusammengefasst und mit den zugehörigen Gerichten angezeigt. Wochen wählen, Artikel ergänzen, Mengen ändern, Löschen oder Abhaken rückgängig machen",
+        f5t: "Gerichteverlauf",
+        f5d: "Gespeicherte Gerichte mit einem Tipp wiederverwenden. Nach Namen suchen, sortieren und mehreren Gerichten auf einmal Kategorien zuweisen",
+        f6t: "Homescreen-Widget",
+        f6d: "Die heutigen Mahlzeiten auf dem Homescreen (Small, Medium, Large; Large zeigt auch morgen). Die Farben folgen dem gewählten Design",
+        f7t: "Designs und Darstellung",
+        f7d: "System, Hell oder Dunkel. Designs: „Natürlich & warm“ und „Klar & minimal“ (Plus)",
+        f8t: "Vollständig offline nutzbar",
+        f8d: "Kein Internet, kein Konto, keine Anmeldung. Funktioniert auch bei schlechtem Empfang im Laden",
+        f9t: "Sicherung & Wiederherstellung",
+        f9d: "Automatische iCloud-Sicherung, dazu Export und Import als JSON-Datei für den Gerätewechsel",
+        f10t: "8 Sprachen",
+        f10d: "Japanisch, Englisch, Spanisch, Chinesisch (vereinfacht und traditionell), Französisch, Deutsch, Koreanisch",
+        s1: "Wochenplan mit Frühstück, Mittag und Abend",
+        s2: "Einkaufsliste mit den zugehörigen Gerichten je Zutat",
+        s3: "Gericht bearbeiten mit Zutaten und Kategorien",
+        s4: "Wochenplan in hellem und dunklem Design",
+        s5: "Homescreen-Widget mit den Mahlzeiten von heute und morgen",
+        s6: "Bildschirm mit dem Gerichteverlauf",
+        premiumLabel: "Plus",
+        premiumTitle: "Werbefrei und mehr nach Ihrem Geschmack",
+        premiumDesc: "Ein Einmalkauf: keine Werbung, das Design „Klar & minimal“ und Wahl des Gericht-Bilds (bei zwei oder mehr Kategorien). Kein Abo. Wer die Werbung schon entfernt hat, besitzt Plus.",
         premiumPrice: "Einmaliger Kauf",
         supportLabel: "Support",
         reviewLink: "Bewertung schreiben",
