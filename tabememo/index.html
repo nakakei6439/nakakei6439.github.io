@@ -45,6 +45,10 @@
     .screenshots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 0 8px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
     .screenshots img { width: 200px; height: auto; border-radius: 14px; border: 1px solid #E5E5EA; flex-shrink: 0; scroll-snap-align: start; background: #fff; }
     footer { text-align: center; color: #888; font-size: 13px; padding: 24px; }
+    .contact-form { display: block; width: 100%; max-width: 100%; height: 1140px; border: 0; border-radius: 8px; background: #fff; }
+    @media (min-width: 430px) { .contact-form { height: 1040px; } }
+    @media (min-width: 680px) { .contact-form { height: 840px; } }
+    .contact-open { font-size: 13px; margin-top: 10px; }
   </style>
 </head>
 <body>
@@ -102,10 +106,11 @@
       <p data-i18n="pricingText">無料でご利用いただけます（非パーソナライズの広告を表示）。¥480の買い切り購入で、すべての広告を非表示にできます。</p>
     </section>
 
-    <section>
+    <section id="contact">
       <h2 data-i18n="h2Support">サポート・お問い合わせ</h2>
       <p data-i18n="supportText">ご質問・ご要望・不具合のご報告は、下記までお気軽にご連絡ください。</p>
-      <p><span data-i18n="emailLabel">メール：</span><a href="mailto:nakakei6439@gmail.com">nakakei6439@gmail.com</a></p>
+      <iframe class="contact-form" src="https://docs.google.com/forms/d/e/1FAIpQLSfekdd6QELxXA-5pdJ6KdoEDk1JidVgJVSI7CoqzHiBu3nwhw/viewform?embedded=true" title="お問い合わせフォーム / Contact form" loading="lazy"></iframe>
+      <p class="contact-open"><a href="https://docs.google.com/forms/d/e/1FAIpQLSfekdd6QELxXA-5pdJ6KdoEDk1JidVgJVSI7CoqzHiBu3nwhw/viewform" target="_blank" rel="noopener" data-i18n="formOpen">フォームが表示されないときは、別タブで開く</a></p>
       <p class="links" style="margin-top:12px;">
         <a href="./how-to-use.html" data-i18n="howToLink">使い方ガイド</a>
         <a href="./privacy.html" data-i18n="privacyLink">プライバシーポリシー</a>
@@ -138,7 +143,7 @@
         pricingText: "無料でご利用いただけます（非パーソナライズの広告を表示）。¥480の買い切り購入で、すべての広告を非表示にできます。",
         h2Support: "サポート・お問い合わせ",
         supportText: "ご質問・ご要望・不具合のご報告は、下記までお気軽にご連絡ください。",
-        emailLabel: "メール：",
+        formOpen: "フォームが表示されないときは、別タブで開く",
         howToLink: "使い方ガイド",
         privacyLink: "プライバシーポリシー",
         footer: "© 2026 Keita Nakagawa",
@@ -162,7 +167,7 @@
         pricingText: "Free to use (shows non-personalized ads). A one-time in-app purchase removes all ads.",
         h2Support: "Support & Contact",
         supportText: "For questions, requests, or bug reports, feel free to reach out below.",
-        emailLabel: "Email: ",
+        formOpen: "Form not showing? Open it in a new tab",
         howToLink: "How to Use",
         privacyLink: "Privacy Policy",
         footer: "© 2026 Keita Nakagawa",
@@ -186,7 +191,7 @@
         pricingText: "可免费使用（展示非个性化广告）。一次性购买即可移除所有广告。",
         h2Support: "支持与联系方式",
         supportText: "如有问题、需求或故障报告，请随时通过以下方式联系我们。",
-        emailLabel: "邮箱：",
+        formOpen: "表单未显示？在新标签页中打开",
         howToLink: "使用指南",
         privacyLink: "隐私政策",
         footer: "© 2026 Keita Nakagawa",
@@ -210,7 +215,7 @@
         pricingText: "可免費使用（顯示非個人化廣告）。一次性購買即可移除所有廣告。",
         h2Support: "支援與聯絡方式",
         supportText: "如有問題、需求或故障回報，請隨時透過以下方式與我們聯絡。",
-        emailLabel: "電子郵件：",
+        formOpen: "表單未顯示？在新分頁中開啟",
         howToLink: "使用指南",
         privacyLink: "隱私權政策",
         footer: "© 2026 Keita Nakagawa",
@@ -234,7 +239,7 @@
         pricingText: "Gratuit à l'utilisation (affiche des publicités non personnalisées). Un achat unique permet de supprimer toutes les publicités.",
         h2Support: "Assistance et contact",
         supportText: "Pour toute question, demande ou signalement de bug, n'hésitez pas à nous contacter ci-dessous.",
-        emailLabel: "E-mail : ",
+        formOpen: "Le formulaire ne s’affiche pas ? Ouvrez-le dans un nouvel onglet",
         howToLink: "Guide d'utilisation",
         privacyLink: "Politique de confidentialité",
         footer: "© 2026 Keita Nakagawa",
@@ -258,7 +263,7 @@
         pricingText: "Kostenlos nutzbar (zeigt nicht personalisierte Werbung). Mit einem einmaligen Kauf entfernen Sie die gesamte Werbung.",
         h2Support: "Support & Kontakt",
         supportText: "Bei Fragen, Wünschen oder Fehlermeldungen kontaktieren Sie uns gerne über die folgenden Wege.",
-        emailLabel: "E-Mail: ",
+        formOpen: "Formular wird nicht angezeigt? In neuem Tab öffnen",
         howToLink: "Anleitung",
         privacyLink: "Datenschutzerklärung",
         footer: "© 2026 Keita Nakagawa",
@@ -282,7 +287,7 @@
         pricingText: "Gratis para usar (muestra anuncios no personalizados). Con una compra única puedes eliminar todos los anuncios.",
         h2Support: "Soporte y contacto",
         supportText: "Si tienes preguntas, sugerencias o quieres reportar un error, contáctanos a continuación.",
-        emailLabel: "Correo: ",
+        formOpen: "¿No se muestra el formulario? Ábrelo en una pestaña nueva",
         howToLink: "Guía de uso",
         privacyLink: "Política de privacidad",
         footer: "© 2026 Keita Nakagawa",
@@ -306,7 +311,7 @@
         pricingText: "무료로 이용할 수 있습니다(비개인화 광고가 표시됩니다). 일회성 구매로 모든 광고를 제거할 수 있습니다.",
         h2Support: "지원 및 문의",
         supportText: "궁금한 점, 요청 사항, 오류 신고는 아래로 편하게 연락해 주세요.",
-        emailLabel: "이메일: ",
+        formOpen: "양식이 표시되지 않으면 새 탭에서 열기",
         howToLink: "사용 가이드",
         privacyLink: "개인정보 처리방침",
         footer: "© 2026 Keita Nakagawa",

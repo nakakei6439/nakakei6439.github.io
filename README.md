@@ -13,9 +13,16 @@
 | `Code-Tweet/` | Code Tweet | [Web](https://code-tweet.vercel.app/) | トップ / プライバシーポリシー / 使い方ガイド |
 | `sameq/` | SameQ | iOS（審査準備中） | トップ / プライバシーポリシー / 利用規約 |
 | `relaxwithme/` | Relax with Me: Eyes | iOS（App Store 未公開） | サポート / プライバシーポリシー |
+| `scrollback/` | Scrollback | iOS（App Store 未公開） | サポート / プライバシーポリシー |
 
-`relaxwithme/` はアプリが App Store に出るまで、トップページには載せない。
-連絡先は、サポートページ（`relaxwithme/#contact`）に埋め込んだ Google フォーム。
+`relaxwithme/` と `scrollback/` は未公開アプリのため、トップページには載せていない。
+
+## お問い合わせ
+
+献立カート・たべメモ・フォーカスジム・Relax with Me・Scrollback の連絡先は、各アプリのサポートページ（`<app>/#contact`）に埋め込んだ Google フォーム（アプリごとに 1 つ）。
+プライバシーポリシー・利用規約からは、このフォームの位置へリンクする。
+
+献立カートのプライバシーポリシーの正の URL は `kondate-cart/privacy.html`。旧 URL の `privacy-policy.html` は転送だけする。
 
 全ページ 8言語対応（日本語・英語・ドイツ語・スペイン語・フランス語・韓国語・簡体字・繁体字）。
 **例外: `sameq/` は現時点で日本語・英語の2言語のみ**（App Store審査提出を優先したため）。
