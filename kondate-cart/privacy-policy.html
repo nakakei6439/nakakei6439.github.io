@@ -23,34 +23,39 @@
     <li data-i18n="s1_li1">献立の入力内容（料理名・材料）</li>
     <li data-i18n="s1_li2">買い物リストの内容</li>
     <li data-i18n="s1_li3">料理履歴</li>
+    <li data-i18n="s1_li4">アプリの設定と購入状態</li>
   </ul>
-  <p data-i18n="s1_p2">これらのデータは、下記の iCloud バックアップと利用状況の分析を除き、端末の外部に送信されることはなく、開発者もアクセスできません。</p>
+  <p data-i18n="s1_p2">これらのデータは、下記の iCloud バックアップ、利用状況の分析、アプリ内購入の処理（RevenueCat）、およびお客様ご自身がエクスポートして保存・共有する場合を除き、端末の外部に送信されることはありません。献立・買い物リスト・料理履歴の内容に、開発者がアクセスすることはできません。</p>
 
   <h2 data-i18n="s_icloud_title">2. iCloud バックアップ</h2>
-  <p data-i18n="s_icloud_p">本アプリは、献立・買い物リスト・料理履歴・設定などのデータを、お客様の iCloud（Apple の iCloud キー・バリューストレージ）に自動的に同期・バックアップします。このデータはお客様の Apple アカウント内に保存され、Apple のプライバシーポリシーに従って管理されます。開発者はこのデータにアクセスできません。端末の設定で本アプリの iCloud をオフにすると、同期を停止できます。</p>
+  <p data-i18n="s_icloud_p">本アプリは、献立・買い物リスト・料理履歴・買い物リストの設定（対象週・並び順）を、お客様の iCloud（Apple の iCloud キー・バリューストレージ）に自動的に同期・バックアップします。このデータはお客様の Apple アカウント内に保存され、Apple のプライバシーポリシーに従って管理されます。開発者はこのデータにアクセスできません。端末が iCloud にサインインしていない間は同期されません。アプリ内に同期をオフにする設定はありません。</p>
 
   <h2 data-i18n="s_analytics_title">3. 利用状況の分析</h2>
-  <p data-i18n="s_analytics_p">本アプリは、機能改善のために、匿名の利用状況データ（画面の表示回数や操作イベントなど）を Google アナリティクス（GA4）および Firebase に送信することがあります。氏名・メールアドレス・献立の内容など、お客様を特定できる情報は含まれません。この送信は、アプリの設定画面からいつでもオフにできます。</p>
+  <p data-i18n="s_analytics_p">本アプリは、機能改善のために、匿名の利用状況データ（画面の表示、操作イベント、購入の結果、広告の表示など）を Google アナリティクス（GA4）および Firebase に送信することがあります。あわせて、アプリのインストールごとに生成される識別子、端末の識別子（ベンダー識別子：IDFV）、端末の機種や OS などの情報、おおよその地域、アプリの入手経路（App Store・TestFlight など）と開発者の端末かどうかの区分が送信されることがあります。広告識別子（IDFA）は分析には使わない設定にしています。氏名・メールアドレス・献立の内容など、お客様を特定できる情報は含まれません。この送信は、アプリの設定画面の「利用データの送信」でいつでもオフにできます（広告の表示と購入の処理には影響しません）。</p>
 
   <h2 data-i18n="s2_title">4. 広告について</h2>
-  <p data-i18n="s2_p">本アプリは Google AdMob による広告を表示する場合があります。AdMob は広告配信のために端末の広告識別子（IDFA）を使用することがあります。詳細は下記をご確認ください。</p>
+  <p data-i18n="s2_p">本アプリは、「プラス」を購入していない場合に、Google AdMob による広告を表示することがあります。広告の配信・測定や不具合の診断のために、AdMob は端末の識別子、IP アドレスから推定されるおおよその位置、広告の表示や操作に関する情報、動作状況やクラッシュの情報などを収集することがあります。広告識別子（IDFA）は、起動時の確認で追跡（トラッキング）を許可した場合にのみ使用されます。この許可は、iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」で変更できます。お住まいの地域によっては、広告に関する同意の確認画面が表示されることがあります。「プラス」を購入済みの場合でも、起動時に、広告に関する同意を確認するための通信が行われることがあります。詳細は下記をご確認ください。</p>
   <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener" data-i18n="s2_glink">Google のプライバシーポリシー</a></p>
 
-  <h2 data-i18n="s3_title">5. 第三者へのデータ提供</h2>
-  <p data-i18n="s3_p">開発者は、法令に基づく場合を除き、お客様の情報を第三者に提供することはありません。</p>
+  <h2 data-i18n="s_purchase_title">5. アプリ内購入について</h2>
+  <p data-i18n="s_purchase_p">「プラス」の購入と復元は Apple の App 内課金で行い、購入状態の管理に RevenueCat, Inc. のサービスを使用します。RevenueCat には、アプリの起動時や購入・復元時に、自動生成されるユーザー識別子、購入情報（商品、価格、通貨、購入日時、レシートなど）、端末の識別子（IDFV）、OS やアプリのバージョンなどの情報、アプリの入手経路と開発者の端末かどうかの区分が送信されます（購入していない場合も送信されます）。氏名・メールアドレス・献立の内容は送信しません。クレジットカードなどの支払い情報は Apple が処理し、開発者は受け取りません。「利用データの送信」をオフにしても、この送信は停止しません。</p>
+  <p><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener" data-i18n="s_purchase_link">RevenueCat のプライバシーポリシー</a></p>
 
-  <h2 data-i18n="s4_title">6. データの削除</h2>
-  <p data-i18n="s4_p">アプリをアンインストールすると、端末に保存されたデータは削除されます。iCloud に同期されたデータは、端末の設定またはアプリの設定から削除できます。</p>
+  <h2 data-i18n="s3_title">6. 第三者へのデータ提供</h2>
+  <p data-i18n="s3_p">開発者は、上記の各サービス（Apple、Google、RevenueCat）の利用に伴う送信と、法令に基づく場合を除き、お客様の情報を第三者に提供することはありません。</p>
 
-  <h2 data-i18n="s5_title">7. 本ポリシーの変更</h2>
+  <h2 data-i18n="s4_title">7. データの削除</h2>
+  <p data-i18n="s4_p">アプリをアンインストールすると、端末に保存されたデータは削除されます。iCloud に同期されたデータはアンインストールしても残り、再インストールすると復元されることがあります。アプリ内で献立や料理などを削除すると、iCloud の同期が行われている場合は、その内容が iCloud のバックアップにも反映されます。iCloud のバックアップ全体を一括で削除する操作は、アプリにはありません。エクスポートしたファイルは、保存・共有した先で削除してください。Google や RevenueCat に送信済みのデータは、アプリをアンインストールしても削除されません。このデータに関するお問い合わせは、下記の連絡先へご連絡ください。</p>
+
+  <h2 data-i18n="s5_title">8. 本ポリシーの変更</h2>
   <p data-i18n="s5_p">本ポリシーは必要に応じて更新することがあります。変更後のポリシーはこのページに掲載します。</p>
 
-  <h2 data-i18n="s6_title">8. お問い合わせ</h2>
+  <h2 data-i18n="s6_title">9. お問い合わせ</h2>
   <p data-i18n="s6_p">プライバシーに関するご質問は下記までご連絡ください。</p>
   <p><span data-i18n="s6_email_label">メール：</span><a href="mailto:nakakei6439@gmail.com">nakakei6439@gmail.com</a></p>
 
   <footer>
-    <p data-i18n="updated">最終更新日：2026年9月1日</p>
+    <p data-i18n="updated">最終更新日：2026年12月31日</p>
   </footer>
 
   <script src="/assets/i18n.js"></script>
@@ -65,24 +70,28 @@
         s1_li1: "献立の入力内容（料理名・材料）",
         s1_li2: "買い物リストの内容",
         s1_li3: "料理履歴",
-        s1_p2: "これらのデータは、下記の iCloud バックアップと利用状況の分析を除き、端末の外部に送信されることはなく、開発者もアクセスできません。",
+        s1_li4: "アプリの設定と購入状態",
+        s1_p2: "これらのデータは、下記の iCloud バックアップ、利用状況の分析、アプリ内購入の処理（RevenueCat）、およびお客様ご自身がエクスポートして保存・共有する場合を除き、端末の外部に送信されることはありません。献立・買い物リスト・料理履歴の内容に、開発者がアクセスすることはできません。",
         s_icloud_title: "2. iCloud バックアップ",
-        s_icloud_p: "本アプリは、献立・買い物リスト・料理履歴・設定などのデータを、お客様の iCloud（Apple の iCloud キー・バリューストレージ）に自動的に同期・バックアップします。このデータはお客様の Apple アカウント内に保存され、Apple のプライバシーポリシーに従って管理されます。開発者はこのデータにアクセスできません。端末の設定で本アプリの iCloud をオフにすると、同期を停止できます。",
+        s_icloud_p: "本アプリは、献立・買い物リスト・料理履歴・買い物リストの設定（対象週・並び順）を、お客様の iCloud（Apple の iCloud キー・バリューストレージ）に自動的に同期・バックアップします。このデータはお客様の Apple アカウント内に保存され、Apple のプライバシーポリシーに従って管理されます。開発者はこのデータにアクセスできません。端末が iCloud にサインインしていない間は同期されません。アプリ内に同期をオフにする設定はありません。",
         s_analytics_title: "3. 利用状況の分析",
-        s_analytics_p: "本アプリは、機能改善のために、匿名の利用状況データ（画面の表示回数や操作イベントなど）を Google アナリティクス（GA4）および Firebase に送信することがあります。氏名・メールアドレス・献立の内容など、お客様を特定できる情報は含まれません。この送信は、アプリの設定画面からいつでもオフにできます。",
+        s_analytics_p: "本アプリは、機能改善のために、匿名の利用状況データ（画面の表示、操作イベント、購入の結果、広告の表示など）を Google アナリティクス（GA4）および Firebase に送信することがあります。あわせて、アプリのインストールごとに生成される識別子、端末の識別子（ベンダー識別子：IDFV）、端末の機種や OS などの情報、おおよその地域、アプリの入手経路（App Store・TestFlight など）と開発者の端末かどうかの区分が送信されることがあります。広告識別子（IDFA）は分析には使わない設定にしています。氏名・メールアドレス・献立の内容など、お客様を特定できる情報は含まれません。この送信は、アプリの設定画面の「利用データの送信」でいつでもオフにできます（広告の表示と購入の処理には影響しません）。",
         s2_title: "4. 広告について",
-        s2_p: "本アプリは Google AdMob による広告を表示する場合があります。AdMob は広告配信のために端末の広告識別子（IDFA）を使用することがあります。詳細は下記をご確認ください。",
+        s2_p: "本アプリは、「プラス」を購入していない場合に、Google AdMob による広告を表示することがあります。広告の配信・測定や不具合の診断のために、AdMob は端末の識別子、IP アドレスから推定されるおおよその位置、広告の表示や操作に関する情報、動作状況やクラッシュの情報などを収集することがあります。広告識別子（IDFA）は、起動時の確認で追跡（トラッキング）を許可した場合にのみ使用されます。この許可は、iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」で変更できます。お住まいの地域によっては、広告に関する同意の確認画面が表示されることがあります。「プラス」を購入済みの場合でも、起動時に、広告に関する同意を確認するための通信が行われることがあります。詳細は下記をご確認ください。",
         s2_glink: "Google のプライバシーポリシー",
-        s3_title: "5. 第三者へのデータ提供",
-        s3_p: "開発者は、法令に基づく場合を除き、お客様の情報を第三者に提供することはありません。",
-        s4_title: "6. データの削除",
-        s4_p: "アプリをアンインストールすると、端末に保存されたデータは削除されます。iCloud に同期されたデータは、端末の設定またはアプリの設定から削除できます。",
-        s5_title: "7. 本ポリシーの変更",
+        s_purchase_title: "5. アプリ内購入について",
+        s_purchase_p: "「プラス」の購入と復元は Apple の App 内課金で行い、購入状態の管理に RevenueCat, Inc. のサービスを使用します。RevenueCat には、アプリの起動時や購入・復元時に、自動生成されるユーザー識別子、購入情報（商品、価格、通貨、購入日時、レシートなど）、端末の識別子（IDFV）、OS やアプリのバージョンなどの情報、アプリの入手経路と開発者の端末かどうかの区分が送信されます（購入していない場合も送信されます）。氏名・メールアドレス・献立の内容は送信しません。クレジットカードなどの支払い情報は Apple が処理し、開発者は受け取りません。「利用データの送信」をオフにしても、この送信は停止しません。",
+        s_purchase_link: "RevenueCat のプライバシーポリシー",
+        s3_title: "6. 第三者へのデータ提供",
+        s3_p: "開発者は、上記の各サービス（Apple、Google、RevenueCat）の利用に伴う送信と、法令に基づく場合を除き、お客様の情報を第三者に提供することはありません。",
+        s4_title: "7. データの削除",
+        s4_p: "アプリをアンインストールすると、端末に保存されたデータは削除されます。iCloud に同期されたデータはアンインストールしても残り、再インストールすると復元されることがあります。アプリ内で献立や料理などを削除すると、iCloud の同期が行われている場合は、その内容が iCloud のバックアップにも反映されます。iCloud のバックアップ全体を一括で削除する操作は、アプリにはありません。エクスポートしたファイルは、保存・共有した先で削除してください。Google や RevenueCat に送信済みのデータは、アプリをアンインストールしても削除されません。このデータに関するお問い合わせは、下記の連絡先へご連絡ください。",
+        s5_title: "8. 本ポリシーの変更",
         s5_p: "本ポリシーは必要に応じて更新することがあります。変更後のポリシーはこのページに掲載します。",
-        s6_title: "8. お問い合わせ",
+        s6_title: "9. お問い合わせ",
         s6_p: "プライバシーに関するご質問は下記までご連絡ください。",
         s6_email_label: "メール：",
-        updated: "最終更新日：2026年9月1日"
+        updated: "最終更新日：2026年12月31日"
       },
       en: {
         pageTitle: "Privacy Policy | KondateCart",
@@ -93,24 +102,28 @@
         s1_li1: "Meal plan entries (dish names and ingredients)",
         s1_li2: "Shopping list contents",
         s1_li3: "Cooking history",
-        s1_p2: "Except for the iCloud backup and usage analytics described below, this data is not sent outside your device, and the developer cannot access it.",
+        s1_li4: "App settings and purchase status",
+        s1_p2: "Except for the iCloud backup and usage analytics described below, the processing of in-app purchases (RevenueCat), and files you export and save or share yourself, this data is not sent outside your device. The developer cannot access the contents of your meal plans, shopping list, or cooking history.",
         s_icloud_title: "2. iCloud Backup",
-        s_icloud_p: "The App automatically syncs and backs up your data (meal plans, shopping list, cooking history, and settings) to your iCloud (Apple's iCloud key-value storage). This data is stored within your Apple account and handled under Apple's privacy policy; the developer cannot access it. You can stop this sync by turning off iCloud for the App in your device settings.",
+        s_icloud_p: "The App automatically syncs and backs up your meal plans, shopping list, cooking history, and shopping list settings (target weeks and sort order) to your iCloud (Apple's iCloud key-value storage). This data is stored within your Apple account and handled under Apple's privacy policy; the developer cannot access it. No syncing takes place while your device is not signed in to iCloud. The App has no setting to turn this sync off.",
         s_analytics_title: "3. Usage Analytics",
-        s_analytics_p: "To improve the App, anonymous usage data (such as screen views and interaction events) may be sent to Google Analytics (GA4) and Firebase. It contains no information that identifies you, such as your name, email address, or the contents of your meal plans. You can turn this off at any time from the App's settings screen.",
+        s_analytics_p: "To improve the App, anonymous usage data (such as screen views, interaction events, purchase results, and ad displays) may be sent to Google Analytics (GA4) and Firebase. Along with it, an identifier generated for each installation, a device identifier (identifier for vendor, IDFV), information such as device model and OS, approximate region, how the App was obtained (App Store, TestFlight, etc.), and whether the device belongs to the developer may be sent. Analytics is configured not to use the advertising identifier (IDFA). It contains no information that identifies you, such as your name, email address, or the contents of your meal plans. You can turn this off at any time with “Share usage data” on the App's settings screen (this does not affect ads or purchase processing).",
         s2_title: "4. Advertising",
-        s2_p: "The App may display ads via Google AdMob. AdMob may use your device’s advertising identifier (IDFA) to deliver ads. For details, please see the link below.",
+        s2_p: "If you have not purchased “Plus”, the App may display ads via Google AdMob. To deliver and measure ads and diagnose problems, AdMob may collect device identifiers, approximate location estimated from your IP address, information about ads shown and your interactions with them, and performance and crash information. The advertising identifier (IDFA) is used only if you allow tracking when asked at launch. You can change this permission on your iPhone under Settings > Privacy & Security > Tracking. Depending on where you live, a consent screen about advertising may be shown. Even if you have purchased “Plus”, communication to check consent regarding advertising may take place at launch. For details, please see the link below.",
         s2_glink: "Google Privacy Policy",
-        s3_title: "5. Sharing Data with Third Parties",
-        s3_p: "The developer does not provide your information to third parties except as required by law.",
-        s4_title: "6. Deleting Your Data",
-        s4_p: "Uninstalling the App deletes the data stored on your device. Data synced to iCloud can be removed from your device settings or from the App's settings.",
-        s5_title: "7. Changes to This Policy",
+        s_purchase_title: "5. In-App Purchases",
+        s_purchase_p: "Purchases and restores of “Plus” are made through Apple's In-App Purchase, and the App uses the service of RevenueCat, Inc. to manage purchase status. When the App launches and when you purchase or restore, the following is sent to RevenueCat: an automatically generated user identifier, purchase information (product, price, currency, purchase date, receipt, etc.), a device identifier (IDFV), information such as OS and app version, how the App was obtained, and whether the device belongs to the developer (this is sent even if you have not purchased anything). Your name, email address, and meal plan contents are not sent. Payment information such as credit card details is processed by Apple and is not received by the developer. Turning off “Share usage data” does not stop this transmission.",
+        s_purchase_link: "RevenueCat Privacy Policy",
+        s3_title: "6. Sharing Data with Third Parties",
+        s3_p: "The developer does not provide your information to third parties, except for the transmissions involved in using the services above (Apple, Google, RevenueCat) and as required by law.",
+        s4_title: "7. Deleting Your Data",
+        s4_p: "Uninstalling the App deletes the data stored on your device. Data synced to iCloud remains after uninstalling and may be restored if you reinstall the App. When you delete meal plans, dishes, and so on in the App, the change is also reflected in the iCloud backup if iCloud syncing is taking place. The App has no function to delete the entire iCloud backup at once. Please delete exported files wherever you saved or shared them. Data already sent to Google or RevenueCat is not deleted by uninstalling the App. For inquiries about this data, please use the contact below.",
+        s5_title: "8. Changes to This Policy",
         s5_p: "This policy may be updated as needed. The revised policy will be posted on this page.",
-        s6_title: "8. Contact",
+        s6_title: "9. Contact",
         s6_p: "If you have any questions about privacy, please contact us below.",
         s6_email_label: "Email: ",
-        updated: "Last updated: September 1, 2026"
+        updated: "Last updated: December 31, 2026"
       },
       es: {
         pageTitle: "Política de privacidad | KondateCart",
@@ -121,24 +134,28 @@
         s1_li1: "Entradas del menú (nombres de platos e ingredientes)",
         s1_li2: "Contenido de la lista de compras",
         s1_li3: "Historial de platos",
-        s1_p2: "Salvo la copia de seguridad en iCloud y el análisis de uso que se describen a continuación, estos datos no se envían fuera de tu dispositivo y el desarrollador no puede acceder a ellos.",
+        s1_li4: "Ajustes de la App y estado de compra",
+        s1_p2: "Salvo la copia de seguridad en iCloud y el análisis de uso que se describen a continuación, el procesamiento de las compras dentro de la app (RevenueCat) y los archivos que tú mismo exportes y guardes o compartas, estos datos no se envían fuera de tu dispositivo. El desarrollador no puede acceder al contenido de tus menús, tu lista de compras ni tu historial de platos.",
         s_icloud_title: "2. Copia de seguridad en iCloud",
-        s_icloud_p: "La App sincroniza y respalda automáticamente tus datos (menús, lista de compras, historial de platos y ajustes) en tu iCloud (almacenamiento clave-valor de iCloud de Apple). Estos datos se guardan dentro de tu cuenta de Apple y se tratan según la política de privacidad de Apple; el desarrollador no puede acceder a ellos. Puedes detener esta sincronización desactivando iCloud para la App en los ajustes de tu dispositivo.",
+        s_icloud_p: "La App sincroniza y respalda automáticamente tus menús, lista de compras, historial de platos y ajustes de la lista de compras (semanas incluidas y orden) en tu iCloud (almacenamiento clave-valor de iCloud de Apple). Estos datos se guardan dentro de tu cuenta de Apple y se tratan según la política de privacidad de Apple; el desarrollador no puede acceder a ellos. No se sincroniza mientras el dispositivo no tenga una sesión de iCloud iniciada. La App no tiene ningún ajuste para desactivar esta sincronización.",
         s_analytics_title: "3. Análisis de uso",
-        s_analytics_p: "Para mejorar la App, se pueden enviar datos de uso anónimos (como vistas de pantalla y eventos de interacción) a Google Analytics (GA4) y Firebase. No incluyen información que te identifique, como tu nombre, correo electrónico o el contenido de tus menús. Puedes desactivarlo en cualquier momento desde la pantalla de ajustes de la App.",
+        s_analytics_p: "Para mejorar la App, se pueden enviar datos de uso anónimos (como vistas de pantalla, eventos de interacción, resultados de compra y visualizaciones de anuncios) a Google Analytics (GA4) y Firebase. Junto con ellos pueden enviarse un identificador generado en cada instalación, un identificador del dispositivo (identificador para proveedores, IDFV), información como el modelo del dispositivo y el sistema operativo, la región aproximada, la vía por la que se obtuvo la App (App Store, TestFlight, etc.) y si el dispositivo pertenece al desarrollador. El análisis está configurado para no usar el identificador de publicidad (IDFA). No incluyen información que te identifique, como tu nombre, correo electrónico o el contenido de tus menús. Puedes desactivarlo en cualquier momento con «Enviar datos de uso» en la pantalla de ajustes de la App (esto no afecta a los anuncios ni al procesamiento de compras).",
         s2_title: "4. Publicidad",
-        s2_p: "La App puede mostrar anuncios mediante Google AdMob. AdMob puede usar el identificador de publicidad (IDFA) de tu dispositivo para mostrar anuncios. Para más información, consulta el enlace siguiente.",
+        s2_p: "Si no has comprado «Plus», la App puede mostrar anuncios mediante Google AdMob. Para mostrar y medir anuncios y diagnosticar fallos, AdMob puede recopilar identificadores del dispositivo, la ubicación aproximada estimada a partir de la dirección IP, información sobre los anuncios mostrados y tus interacciones con ellos, y datos de rendimiento y de bloqueos. El identificador de publicidad (IDFA) solo se usa si permites el rastreo cuando se te pregunta al iniciar la App. Puedes cambiar este permiso en tu iPhone en Ajustes > Privacidad y seguridad > Rastreo. Según dónde vivas, puede mostrarse una pantalla de consentimiento sobre publicidad. Aunque hayas comprado «Plus», al iniciar la App puede producirse una comunicación para comprobar el consentimiento sobre publicidad. Para más información, consulta el enlace siguiente.",
         s2_glink: "Política de privacidad de Google",
-        s3_title: "5. Compartir datos con terceros",
-        s3_p: "El desarrollador no proporciona tu información a terceros, salvo cuando lo exija la ley.",
-        s4_title: "6. Eliminación de datos",
-        s4_p: "Al desinstalar la App se eliminan los datos guardados en tu dispositivo. Los datos sincronizados con iCloud se pueden eliminar desde los ajustes de tu dispositivo o desde los ajustes de la App.",
-        s5_title: "7. Cambios en esta política",
+        s_purchase_title: "5. Compras dentro de la App",
+        s_purchase_p: "La compra y restauración de «Plus» se realizan mediante las compras dentro de la app de Apple, y la App usa el servicio de RevenueCat, Inc. para gestionar el estado de compra. Al iniciar la App y al comprar o restaurar, se envía a RevenueCat: un identificador de usuario generado automáticamente, información de compra (producto, precio, moneda, fecha, recibo, etc.), un identificador del dispositivo (IDFV), información como las versiones del sistema operativo y de la App, la vía por la que se obtuvo la App y si el dispositivo pertenece al desarrollador (se envía aunque no hayas comprado nada). No se envían tu nombre, correo electrónico ni el contenido de tus menús. Los datos de pago, como los de la tarjeta de crédito, los procesa Apple y el desarrollador no los recibe. Desactivar «Enviar datos de uso» no detiene este envío.",
+        s_purchase_link: "Política de privacidad de RevenueCat",
+        s3_title: "6. Compartir datos con terceros",
+        s3_p: "El desarrollador no proporciona tu información a terceros, salvo los envíos propios del uso de los servicios anteriores (Apple, Google, RevenueCat) y cuando lo exija la ley.",
+        s4_title: "7. Eliminación de datos",
+        s4_p: "Al desinstalar la App se eliminan los datos guardados en tu dispositivo. Los datos sincronizados con iCloud permanecen tras la desinstalación y pueden restaurarse si vuelves a instalar la App. Cuando eliminas menús, platos, etc. en la App, el cambio también se refleja en la copia de seguridad de iCloud si la sincronización con iCloud está funcionando. La App no tiene ninguna función para eliminar de una vez toda la copia de seguridad de iCloud. Elimina los archivos exportados allí donde los hayas guardado o compartido. Los datos ya enviados a Google o RevenueCat no se eliminan al desinstalar la App. Para consultas sobre estos datos, utiliza el contacto que aparece más abajo.",
+        s5_title: "8. Cambios en esta política",
         s5_p: "Esta política puede actualizarse cuando sea necesario. La política revisada se publicará en esta página.",
-        s6_title: "8. Contacto",
+        s6_title: "9. Contacto",
         s6_p: "Si tienes preguntas sobre privacidad, contáctanos a continuación.",
         s6_email_label: "Correo: ",
-        updated: "Última actualización: 1 de septiembre de 2026"
+        updated: "Última actualización: 31 de diciembre de 2026"
       },
       "zh-Hans": {
         pageTitle: "隐私政策 | 菜单购物车",
@@ -149,24 +166,28 @@
         s1_li1: "菜单内容（菜名与食材）",
         s1_li2: "购物清单内容",
         s1_li3: "做菜历史",
-        s1_p2: "除下述 iCloud 备份和使用情况分析外，这些数据不会发送到设备之外，开发者也无法访问。",
+        s1_li4: "应用设置与购买状态",
+        s1_p2: "除下述 iCloud 备份、使用情况分析、应用内购买的处理（RevenueCat），以及您自行导出并保存或分享的情况外，这些数据不会发送到设备之外。开发者无法访问您的菜单、购物清单和做菜历史的内容。",
         s_icloud_title: "2. iCloud 备份",
-        s_icloud_p: "本应用会自动将您的数据（菜单、购物清单、做菜历史和设置）同步并备份到您的 iCloud（Apple 的 iCloud 键值存储）。这些数据保存在您的 Apple 账户中，按照 Apple 的隐私政策处理，开发者无法访问。您可以在设备设置中为本应用关闭 iCloud 以停止同步。",
+        s_icloud_p: "本应用会自动将您的菜单、购物清单、做菜历史和购物清单设置（对象周与排序方式）同步并备份到您的 iCloud（Apple 的 iCloud 键值存储）。这些数据保存在您的 Apple 账户中，按照 Apple 的隐私政策处理，开发者无法访问。设备未登录 iCloud 期间不会同步。应用内没有关闭该同步的设置。",
         s_analytics_title: "3. 使用情况分析",
-        s_analytics_p: "为改进本应用，可能会向 Google Analytics（GA4）和 Firebase 发送匿名使用数据（如屏幕浏览和操作事件）。其中不包含可识别您身份的信息，例如姓名、电子邮件地址或菜单内容。您可以随时在应用的设置页面中将其关闭。",
+        s_analytics_p: "为改进本应用，可能会向 Google Analytics（GA4）和 Firebase 发送匿名使用数据（如屏幕浏览、操作事件、购买结果和广告展示）。同时可能发送：每次安装时生成的标识符、设备标识符（供应商标识符 IDFV）、设备型号和操作系统等信息、大致地区、应用的获取途径（App Store、TestFlight 等）以及是否为开发者的设备。分析功能设置为不使用广告标识符（IDFA）。其中不包含可识别您身份的信息，例如姓名、电子邮件地址或菜单内容。您可以随时通过应用设置页面中的“发送使用数据”将其关闭（不影响广告展示和购买处理）。",
         s2_title: "4. 关于广告",
-        s2_p: "本应用可能通过 Google AdMob 展示广告。AdMob 可能使用设备的广告标识符（IDFA）来投放广告。详情请查看下方链接。",
+        s2_p: "如果您未购买“Plus”，本应用可能通过 Google AdMob 展示广告。为投放和衡量广告以及诊断故障，AdMob 可能收集设备标识符、根据 IP 地址推断的大致位置、广告展示与操作信息、性能和崩溃信息等。仅当您在启动时的询问中允许跟踪时，才会使用广告标识符（IDFA）。您可以在 iPhone 的“设置”→“隐私与安全性”→“跟踪”中更改该权限。根据您所在的地区，可能会显示广告同意确认界面。即使您已购买“Plus”，启动时也可能进行用于确认广告同意状态的通信。详情请查看下方链接。",
         s2_glink: "Google 隐私政策",
-        s3_title: "5. 向第三方提供数据",
-        s3_p: "除法律要求的情形外，开发者不会将您的信息提供给第三方。",
-        s4_title: "6. 删除数据",
-        s4_p: "卸载本应用会删除保存在设备上的数据。已同步到 iCloud 的数据可从设备设置或应用设置中删除。",
-        s5_title: "7. 本政策的变更",
+        s_purchase_title: "5. 关于应用内购买",
+        s_purchase_p: "“Plus”的购买与恢复通过 Apple 的 App 内购买进行，本应用使用 RevenueCat, Inc. 的服务管理购买状态。在应用启动以及购买或恢复时，会向 RevenueCat 发送：自动生成的用户标识符、购买信息（商品、价格、货币、购买时间、收据等）、设备标识符（IDFV）、操作系统和应用版本等信息、应用的获取途径以及是否为开发者的设备（即使未购买也会发送）。不会发送您的姓名、电子邮件地址或菜单内容。信用卡等支付信息由 Apple 处理，开发者不会获得。关闭“发送使用数据”不会停止此项发送。",
+        s_purchase_link: "RevenueCat 隐私政策",
+        s3_title: "6. 向第三方提供数据",
+        s3_p: "除使用上述各项服务（Apple、Google、RevenueCat）所伴随的发送以及法律要求的情形外，开发者不会将您的信息提供给第三方。",
+        s4_title: "7. 删除数据",
+        s4_p: "卸载本应用会删除保存在设备上的数据。已同步到 iCloud 的数据在卸载后仍会保留，重新安装时可能会被恢复。在应用内删除菜单、菜品等内容后，如果 iCloud 同步正在进行，该变更也会反映到 iCloud 备份中。应用内没有一次性删除全部 iCloud 备份的功能。导出的文件请在您保存或分享的位置删除。已发送给 Google 或 RevenueCat 的数据不会因卸载应用而删除。有关这些数据的咨询，请通过下方联系方式与我们联系。",
+        s5_title: "8. 本政策的变更",
         s5_p: "本政策可能会根据需要更新。更新后的政策将发布在本页面。",
-        s6_title: "8. 联系我们",
+        s6_title: "9. 联系我们",
         s6_p: "如对隐私有任何疑问，请通过以下方式联系我们。",
         s6_email_label: "邮箱：",
-        updated: "最后更新日期：2026年9月1日"
+        updated: "最后更新日期：2026年12月31日"
       },
       "zh-Hant": {
         pageTitle: "隱私政策 | 菜單購物車",
@@ -177,24 +198,28 @@
         s1_li1: "菜單內容（菜名與食材）",
         s1_li2: "購物清單內容",
         s1_li3: "料理紀錄",
-        s1_p2: "除下述 iCloud 備份與使用狀況分析外，這些資料不會傳送到裝置之外，開發者也無法存取。",
+        s1_li4: "應用設定與購買狀態",
+        s1_p2: "除下述 iCloud 備份、使用狀況分析、應用程式內購買的處理（RevenueCat），以及您自行匯出並儲存或分享的情況外，這些資料不會傳送到裝置之外。開發者無法存取您的菜單、購物清單與料理紀錄的內容。",
         s_icloud_title: "2. iCloud 備份",
-        s_icloud_p: "本應用會自動將您的資料（菜單、購物清單、料理紀錄與設定）同步並備份到您的 iCloud（Apple 的 iCloud 鍵值儲存）。這些資料儲存在您的 Apple 帳戶中，依 Apple 的隱私政策處理，開發者無法存取。您可以在裝置設定中為本應用關閉 iCloud 以停止同步。",
+        s_icloud_p: "本應用會自動將您的菜單、購物清單、料理紀錄與購物清單設定（對象週與排序方式）同步並備份到您的 iCloud（Apple 的 iCloud 鍵值儲存）。這些資料儲存在您的 Apple 帳戶中，依 Apple 的隱私政策處理，開發者無法存取。裝置未登入 iCloud 期間不會同步。應用內沒有關閉此同步的設定。",
         s_analytics_title: "3. 使用狀況分析",
-        s_analytics_p: "為改善本應用，可能會向 Google Analytics（GA4）與 Firebase 傳送匿名使用資料（如畫面瀏覽與操作事件）。其中不包含可識別您身分的資訊，例如姓名、電子郵件地址或菜單內容。您可以隨時在應用的設定頁面中將其關閉。",
+        s_analytics_p: "為改善本應用，可能會向 Google Analytics（GA4）與 Firebase 傳送匿名使用資料（如畫面瀏覽、操作事件、購買結果與廣告顯示）。同時可能傳送：每次安裝時產生的識別碼、裝置識別碼（供應商識別碼 IDFV）、裝置型號與作業系統等資訊、大致地區、應用的取得途徑（App Store、TestFlight 等）以及是否為開發者的裝置。分析功能設定為不使用廣告識別碼（IDFA）。其中不包含可識別您身分的資訊，例如姓名、電子郵件地址或菜單內容。您可以隨時透過應用設定頁面中的「傳送使用資料」將其關閉（不影響廣告顯示與購買處理）。",
         s2_title: "4. 關於廣告",
-        s2_p: "本應用可能透過 Google AdMob 顯示廣告。AdMob 可能使用裝置的廣告識別碼（IDFA）來投放廣告。詳情請查看下方連結。",
+        s2_p: "如果您未購買「Plus」，本應用可能透過 Google AdMob 顯示廣告。為投放與評估廣告及診斷問題，AdMob 可能收集裝置識別碼、依 IP 位址推估的大致位置、廣告顯示與操作資訊、效能與當機資訊等。僅當您在啟動時的詢問中允許追蹤時，才會使用廣告識別碼（IDFA）。您可以在 iPhone 的「設定」→「隱私權與安全性」→「追蹤」中變更此權限。依您所在地區，可能會顯示廣告同意確認畫面。即使您已購買「Plus」，啟動時也可能進行用於確認廣告同意狀態的通訊。詳情請查看下方連結。",
         s2_glink: "Google 隱私政策",
-        s3_title: "5. 向第三方提供資料",
-        s3_p: "除法律要求的情形外，開發者不會將您的資訊提供給第三方。",
-        s4_title: "6. 刪除資料",
-        s4_p: "解除安裝本應用會刪除儲存在裝置上的資料。已同步到 iCloud 的資料可從裝置設定或應用設定中刪除。",
-        s5_title: "7. 本政策的變更",
+        s_purchase_title: "5. 關於應用程式內購買",
+        s_purchase_p: "「Plus」的購買與回復透過 Apple 的 App 內購買進行，本應用使用 RevenueCat, Inc. 的服務管理購買狀態。在應用啟動以及購買或回復時，會向 RevenueCat 傳送：自動產生的使用者識別碼、購買資訊（商品、價格、幣別、購買時間、收據等）、裝置識別碼（IDFV）、作業系統與應用版本等資訊、應用的取得途徑以及是否為開發者的裝置（即使未購買也會傳送）。不會傳送您的姓名、電子郵件地址或菜單內容。信用卡等付款資訊由 Apple 處理，開發者不會取得。關閉「傳送使用資料」不會停止此項傳送。",
+        s_purchase_link: "RevenueCat 隱私政策",
+        s3_title: "6. 向第三方提供資料",
+        s3_p: "除使用上述各項服務（Apple、Google、RevenueCat）所伴隨的傳送以及法律要求的情形外，開發者不會將您的資訊提供給第三方。",
+        s4_title: "7. 刪除資料",
+        s4_p: "解除安裝本應用會刪除儲存在裝置上的資料。已同步到 iCloud 的資料在解除安裝後仍會保留，重新安裝時可能會被回復。在應用內刪除菜單、料理等內容後，如果 iCloud 同步正在進行，該變更也會反映到 iCloud 備份中。應用內沒有一次刪除全部 iCloud 備份的功能。匯出的檔案請在您儲存或分享的位置刪除。已傳送給 Google 或 RevenueCat 的資料不會因解除安裝應用而刪除。有關這些資料的詢問，請透過下方聯絡方式與我們聯絡。",
+        s5_title: "8. 本政策的變更",
         s5_p: "本政策可能會視需要更新。更新後的政策將公布於本頁面。",
-        s6_title: "8. 聯絡我們",
+        s6_title: "9. 聯絡我們",
         s6_p: "如對隱私有任何疑問，請透過以下方式與我們聯絡。",
         s6_email_label: "電子郵件：",
-        updated: "最後更新日期：2026年9月1日"
+        updated: "最後更新日期：2026年12月31日"
       },
       ko: {
         pageTitle: "개인정보 처리방침 | 식단카트",
@@ -205,24 +230,28 @@
         s1_li1: "식단 입력 내용(요리명·재료)",
         s1_li2: "장보기 목록 내용",
         s1_li3: "요리 기록",
-        s1_p2: "아래에 설명하는 iCloud 백업과 이용 상황 분석을 제외하고, 이 데이터는 기기 외부로 전송되지 않으며 개발자도 접근할 수 없습니다.",
+        s1_li4: "앱 설정 및 구입 상태",
+        s1_p2: "아래에 설명하는 iCloud 백업, 이용 상황 분석, 앱 내 구입 처리(RevenueCat), 그리고 사용자가 직접 내보내어 저장·공유하는 경우를 제외하고, 이 데이터는 기기 외부로 전송되지 않습니다. 개발자는 식단, 장보기 목록, 요리 기록의 내용에 접근할 수 없습니다.",
         s_icloud_title: "2. iCloud 백업",
-        s_icloud_p: "본 앱은 사용자의 데이터(식단, 장보기 목록, 요리 기록, 설정)를 사용자의 iCloud(Apple의 iCloud 키-값 저장소)에 자동으로 동기화·백업합니다. 이 데이터는 사용자의 Apple 계정 내에 저장되며 Apple의 개인정보 처리방침에 따라 관리되고, 개발자는 접근할 수 없습니다. 기기 설정에서 본 앱의 iCloud를 끄면 동기화를 중지할 수 있습니다.",
+        s_icloud_p: "본 앱은 식단, 장보기 목록, 요리 기록, 장보기 목록 설정(대상 주·정렬 순서)을 사용자의 iCloud(Apple의 iCloud 키-값 저장소)에 자동으로 동기화·백업합니다. 이 데이터는 사용자의 Apple 계정 내에 저장되며 Apple의 개인정보 처리방침에 따라 관리되고, 개발자는 접근할 수 없습니다. 기기가 iCloud에 로그인되어 있지 않은 동안에는 동기화되지 않습니다. 앱에는 이 동기화를 끄는 설정이 없습니다.",
         s_analytics_title: "3. 이용 상황 분석",
-        s_analytics_p: "앱 개선을 위해 익명의 이용 데이터(화면 조회수, 조작 이벤트 등)를 Google 애널리틱스(GA4) 및 Firebase로 전송할 수 있습니다. 이름, 이메일 주소, 식단 내용 등 사용자를 식별할 수 있는 정보는 포함되지 않습니다. 앱의 설정 화면에서 언제든지 끌 수 있습니다.",
+        s_analytics_p: "앱 개선을 위해 익명의 이용 데이터(화면 조회, 조작 이벤트, 구입 결과, 광고 표시 등)를 Google 애널리틱스(GA4) 및 Firebase로 전송할 수 있습니다. 이와 함께 설치할 때마다 생성되는 식별자, 기기 식별자(공급업체 식별자 IDFV), 기기 모델과 OS 등의 정보, 대략적인 지역, 앱 입수 경로(App Store, TestFlight 등), 개발자의 기기인지 여부가 전송될 수 있습니다. 분석에는 광고 식별자(IDFA)를 사용하지 않도록 설정되어 있습니다. 이름, 이메일 주소, 식단 내용 등 사용자를 식별할 수 있는 정보는 포함되지 않습니다. 앱 설정 화면의 ‘사용 데이터 전송’에서 언제든지 끌 수 있습니다(광고 표시와 구입 처리에는 영향이 없습니다).",
         s2_title: "4. 광고에 대하여",
-        s2_p: "본 앱은 Google AdMob을 통해 광고를 표시할 수 있습니다. AdMob은 광고 게재를 위해 기기의 광고 식별자(IDFA)를 사용할 수 있습니다. 자세한 내용은 아래 링크를 확인해 주세요.",
+        s2_p: "‘플러스’를 구입하지 않은 경우, 본 앱은 Google AdMob을 통해 광고를 표시할 수 있습니다. 광고 게재·측정 및 문제 진단을 위해 AdMob은 기기 식별자, IP 주소로 추정한 대략적인 위치, 광고 표시 및 조작 정보, 성능 및 충돌 정보 등을 수집할 수 있습니다. 광고 식별자(IDFA)는 실행 시 확인에서 추적을 허용한 경우에만 사용됩니다. 이 권한은 iPhone의 ‘설정’ → ‘개인정보 보호 및 보안’ → ‘추적’에서 변경할 수 있습니다. 거주 지역에 따라 광고 동의 확인 화면이 표시될 수 있습니다. ‘플러스’를 구입한 경우에도 실행 시 광고 동의를 확인하기 위한 통신이 이루어질 수 있습니다. 자세한 내용은 아래 링크를 확인해 주세요.",
         s2_glink: "Google 개인정보처리방침",
-        s3_title: "5. 제3자 데이터 제공",
-        s3_p: "개발자는 법령에 근거한 경우를 제외하고 사용자의 정보를 제3자에게 제공하지 않습니다.",
-        s4_title: "6. 데이터 삭제",
-        s4_p: "앱을 삭제하면 기기에 저장된 데이터가 삭제됩니다. iCloud에 동기화된 데이터는 기기 설정 또는 앱 설정에서 삭제할 수 있습니다.",
-        s5_title: "7. 본 방침의 변경",
+        s_purchase_title: "5. 앱 내 구입에 대하여",
+        s_purchase_p: "‘플러스’의 구입과 복원은 Apple의 앱 내 구입으로 이루어지며, 본 앱은 구입 상태 관리를 위해 RevenueCat, Inc.의 서비스를 사용합니다. 앱 실행 시와 구입·복원 시 RevenueCat으로 다음 정보가 전송됩니다: 자동 생성되는 사용자 식별자, 구입 정보(상품, 가격, 통화, 구입 일시, 영수증 등), 기기 식별자(IDFV), OS와 앱 버전 등의 정보, 앱 입수 경로, 개발자의 기기인지 여부(구입하지 않은 경우에도 전송됩니다). 이름, 이메일 주소, 식단 내용은 전송하지 않습니다. 신용카드 등의 결제 정보는 Apple이 처리하며 개발자는 받지 않습니다. ‘사용 데이터 전송’을 꺼도 이 전송은 중지되지 않습니다.",
+        s_purchase_link: "RevenueCat 개인정보 처리방침",
+        s3_title: "6. 제3자 데이터 제공",
+        s3_p: "개발자는 위의 각 서비스(Apple, Google, RevenueCat) 이용에 따른 전송과 법령에 근거한 경우를 제외하고 사용자의 정보를 제3자에게 제공하지 않습니다.",
+        s4_title: "7. 데이터 삭제",
+        s4_p: "앱을 삭제하면 기기에 저장된 데이터가 삭제됩니다. iCloud에 동기화된 데이터는 앱을 삭제해도 남아 있으며, 다시 설치하면 복원될 수 있습니다. 앱에서 식단이나 요리 등을 삭제하면, iCloud 동기화가 이루어지는 경우에는 그 내용이 iCloud 백업에도 반영됩니다. 앱에는 iCloud 백업 전체를 한 번에 삭제하는 기능이 없습니다. 내보낸 파일은 저장하거나 공유한 곳에서 삭제해 주세요. Google이나 RevenueCat에 이미 전송된 데이터는 앱을 삭제해도 삭제되지 않습니다. 이 데이터에 관한 문의는 아래 연락처로 연락해 주세요.",
+        s5_title: "8. 본 방침의 변경",
         s5_p: "본 방침은 필요에 따라 업데이트될 수 있습니다. 변경된 방침은 이 페이지에 게시됩니다.",
-        s6_title: "8. 문의",
+        s6_title: "9. 문의",
         s6_p: "개인정보에 관한 문의는 아래로 연락해 주세요.",
         s6_email_label: "이메일: ",
-        updated: "최종 업데이트: 2026년 9월 1일"
+        updated: "최종 업데이트: 2026년 12월 31일"
       },
       fr: {
         pageTitle: "Politique de confidentialité | KondateCart",
@@ -233,24 +262,28 @@
         s1_li1: "Contenu des menus (noms des plats et ingrédients)",
         s1_li2: "Contenu de la liste de courses",
         s1_li3: "Historique des plats",
-        s1_p2: "À l’exception de la sauvegarde iCloud et de l’analyse d’utilisation décrites ci-dessous, ces données ne sont pas envoyées en dehors de votre appareil et le développeur ne peut pas y accéder.",
+        s1_li4: "Réglages de l’App et état d’achat",
+        s1_p2: "À l’exception de la sauvegarde iCloud et de l’analyse d’utilisation décrites ci-dessous, du traitement des achats intégrés (RevenueCat) ainsi que des fichiers que vous exportez et enregistrez ou partagez vous-même, ces données ne sont pas envoyées en dehors de votre appareil. Le développeur ne peut pas accéder au contenu de vos menus, de votre liste de courses ni de l’historique des plats.",
         s_icloud_title: "2. Sauvegarde iCloud",
-        s_icloud_p: "L’App synchronise et sauvegarde automatiquement vos données (menus, liste de courses, historique des plats et réglages) dans votre iCloud (stockage clé-valeur iCloud d’Apple). Ces données sont conservées dans votre compte Apple et traitées conformément à la politique de confidentialité d’Apple ; le développeur ne peut pas y accéder. Vous pouvez arrêter cette synchronisation en désactivant iCloud pour l’App dans les réglages de votre appareil.",
+        s_icloud_p: "L’App synchronise et sauvegarde automatiquement vos menus, votre liste de courses, l’historique des plats et les réglages de la liste de courses (semaines prises en compte et ordre de tri) dans votre iCloud (stockage clé-valeur iCloud d’Apple). Ces données sont conservées dans votre compte Apple et traitées conformément à la politique de confidentialité d’Apple ; le développeur ne peut pas y accéder. Aucune synchronisation n’a lieu tant que votre appareil n’est pas connecté à iCloud. L’App ne propose aucun réglage pour désactiver cette synchronisation.",
         s_analytics_title: "3. Analyse d’utilisation",
-        s_analytics_p: "Afin d’améliorer l’App, des données d’utilisation anonymes (comme les vues d’écran et les événements d’interaction) peuvent être envoyées à Google Analytics (GA4) et Firebase. Elles ne contiennent aucune information permettant de vous identifier, telle que votre nom, votre adresse e-mail ou le contenu de vos menus. Vous pouvez désactiver cet envoi à tout moment depuis l’écran des réglages de l’App.",
+        s_analytics_p: "Afin d’améliorer l’App, des données d’utilisation anonymes (comme les vues d’écran, les événements d’interaction, les résultats d’achat et les affichages de publicités) peuvent être envoyées à Google Analytics (GA4) et Firebase. Peuvent également être envoyés un identifiant généré à chaque installation, un identifiant d’appareil (identifiant fournisseur, IDFV), des informations telles que le modèle de l’appareil et le système d’exploitation, la région approximative, le mode d’obtention de l’App (App Store, TestFlight, etc.) et l’indication que l’appareil appartient ou non au développeur. L’analyse est configurée pour ne pas utiliser l’identifiant publicitaire (IDFA). Ces données ne contiennent aucune information permettant de vous identifier, telle que votre nom, votre adresse e-mail ou le contenu de vos menus. Vous pouvez désactiver cet envoi à tout moment avec « Partager les données d’utilisation » dans l’écran des réglages de l’App (cela n’a pas d’effet sur les publicités ni sur le traitement des achats).",
         s2_title: "4. Publicité",
-        s2_p: "L’App peut afficher des publicités via Google AdMob. AdMob peut utiliser l’identifiant publicitaire (IDFA) de votre appareil pour diffuser des publicités. Pour en savoir plus, consultez le lien ci-dessous.",
+        s2_p: "Si vous n’avez pas acheté « Plus », l’App peut afficher des publicités via Google AdMob. Pour diffuser et mesurer les publicités et diagnostiquer les problèmes, AdMob peut collecter des identifiants d’appareil, la position approximative estimée à partir de l’adresse IP, des informations sur les publicités affichées et vos interactions avec elles, ainsi que des données de performance et de plantage. L’identifiant publicitaire (IDFA) n’est utilisé que si vous autorisez le suivi lorsque la question vous est posée au lancement. Vous pouvez modifier cette autorisation sur votre iPhone dans Réglages > Confidentialité et sécurité > Suivi. Selon votre lieu de résidence, un écran de consentement relatif à la publicité peut s’afficher. Même si vous avez acheté « Plus », une communication servant à vérifier le consentement relatif à la publicité peut avoir lieu au lancement. Pour en savoir plus, consultez le lien ci-dessous.",
         s2_glink: "Politique de confidentialité de Google",
-        s3_title: "5. Communication des données à des tiers",
-        s3_p: "Le développeur ne communique pas vos informations à des tiers, sauf lorsque la loi l’exige.",
-        s4_title: "6. Suppression des données",
-        s4_p: "La désinstallation de l’App supprime les données enregistrées sur votre appareil. Les données synchronisées avec iCloud peuvent être supprimées depuis les réglages de votre appareil ou depuis les réglages de l’App.",
-        s5_title: "7. Modifications de cette politique",
+        s_purchase_title: "5. Achats intégrés",
+        s_purchase_p: "L’achat et la restauration de « Plus » s’effectuent via les achats intégrés d’Apple, et l’App utilise le service de RevenueCat, Inc. pour gérer l’état d’achat. Au lancement de l’App et lors d’un achat ou d’une restauration, sont envoyés à RevenueCat : un identifiant utilisateur généré automatiquement, les informations d’achat (produit, prix, devise, date, reçu, etc.), un identifiant d’appareil (IDFV), des informations telles que les versions du système et de l’App, le mode d’obtention de l’App et l’indication que l’appareil appartient ou non au développeur (ces données sont envoyées même sans achat). Votre nom, votre adresse e-mail et le contenu de vos menus ne sont pas envoyés. Les informations de paiement, comme les données de carte bancaire, sont traitées par Apple et ne sont pas reçues par le développeur. Désactiver « Partager les données d’utilisation » n’interrompt pas cet envoi.",
+        s_purchase_link: "Politique de confidentialité de RevenueCat",
+        s3_title: "6. Communication des données à des tiers",
+        s3_p: "Le développeur ne communique pas vos informations à des tiers, sauf pour les envois liés à l’utilisation des services ci-dessus (Apple, Google, RevenueCat) et lorsque la loi l’exige.",
+        s4_title: "7. Suppression des données",
+        s4_p: "La désinstallation de l’App supprime les données enregistrées sur votre appareil. Les données synchronisées avec iCloud sont conservées après la désinstallation et peuvent être restaurées si vous réinstallez l’App. Lorsque vous supprimez des menus, des plats, etc. dans l’App, la modification est également répercutée sur la sauvegarde iCloud si la synchronisation iCloud fonctionne. L’App ne propose pas de fonction permettant de supprimer d’un seul coup toute la sauvegarde iCloud. Supprimez les fichiers exportés là où vous les avez enregistrés ou partagés. Les données déjà envoyées à Google ou à RevenueCat ne sont pas supprimées par la désinstallation de l’App. Pour toute question concernant ces données, utilisez le contact ci-dessous.",
+        s5_title: "8. Modifications de cette politique",
         s5_p: "Cette politique peut être mise à jour si nécessaire. La politique révisée sera publiée sur cette page.",
-        s6_title: "8. Contact",
+        s6_title: "9. Contact",
         s6_p: "Pour toute question concernant la confidentialité, contactez-nous ci-dessous.",
         s6_email_label: "E-mail : ",
-        updated: "Dernière mise à jour : 1 septembre 2026"
+        updated: "Dernière mise à jour : 31 décembre 2026"
       },
       de: {
         pageTitle: "Datenschutzerklärung | KondateCart",
@@ -261,24 +294,28 @@
         s1_li1: "Menüeinträge (Gerichtnamen und Zutaten)",
         s1_li2: "Inhalt der Einkaufsliste",
         s1_li3: "Gericht-Verlauf",
-        s1_p2: "Mit Ausnahme des unten beschriebenen iCloud-Backups und der Nutzungsanalyse werden diese Daten nicht außerhalb Ihres Geräts übertragen, und der Entwickler kann nicht darauf zugreifen.",
+        s1_li4: "App-Einstellungen und Kaufstatus",
+        s1_p2: "Mit Ausnahme des unten beschriebenen iCloud-Backups und der Nutzungsanalyse, der Abwicklung von In-App-Käufen (RevenueCat) sowie der Dateien, die Sie selbst exportieren und speichern oder teilen, werden diese Daten nicht außerhalb Ihres Geräts übertragen. Der Entwickler kann nicht auf die Inhalte Ihrer Menüpläne, Ihrer Einkaufsliste und Ihres Gericht-Verlaufs zugreifen.",
         s_icloud_title: "2. iCloud-Backup",
-        s_icloud_p: "Die App synchronisiert und sichert Ihre Daten (Menüpläne, Einkaufsliste, Gericht-Verlauf und Einstellungen) automatisch in Ihrer iCloud (Apples iCloud-Schlüssel-Wert-Speicher). Diese Daten werden in Ihrem Apple-Konto gespeichert und gemäß der Datenschutzerklärung von Apple verarbeitet; der Entwickler kann nicht darauf zugreifen. Sie können diese Synchronisierung stoppen, indem Sie iCloud für die App in den Geräteeinstellungen deaktivieren.",
+        s_icloud_p: "Die App synchronisiert und sichert Ihre Menüpläne, Einkaufsliste, Gericht-Verlauf und Einstellungen der Einkaufsliste (berücksichtigte Wochen und Sortierung) automatisch in Ihrer iCloud (Apples iCloud-Schlüssel-Wert-Speicher). Diese Daten werden in Ihrem Apple-Konto gespeichert und gemäß der Datenschutzerklärung von Apple verarbeitet; der Entwickler kann nicht darauf zugreifen. Solange Ihr Gerät nicht bei iCloud angemeldet ist, findet keine Synchronisierung statt. Die App hat keine Einstellung, um diese Synchronisierung auszuschalten.",
         s_analytics_title: "3. Nutzungsanalyse",
-        s_analytics_p: "Zur Verbesserung der App können anonyme Nutzungsdaten (z. B. Bildschirmaufrufe und Interaktionsereignisse) an Google Analytics (GA4) und Firebase gesendet werden. Sie enthalten keine Informationen, die Sie identifizieren, wie Namen, E-Mail-Adresse oder die Inhalte Ihrer Menüpläne. Sie können dies jederzeit im Einstellungsbildschirm der App deaktivieren.",
+        s_analytics_p: "Zur Verbesserung der App können anonyme Nutzungsdaten (z. B. Bildschirmaufrufe, Interaktionsereignisse, Kaufergebnisse und Werbeeinblendungen) an Google Analytics (GA4) und Firebase gesendet werden. Dabei können außerdem gesendet werden: eine bei jeder Installation erzeugte Kennung, eine Gerätekennung (Identifier for Vendor, IDFV), Angaben wie Gerätemodell und Betriebssystem, die ungefähre Region, der Bezugsweg der App (App Store, TestFlight usw.) und ob das Gerät dem Entwickler gehört. Die Analyse ist so eingestellt, dass der Werbe-Identifier (IDFA) nicht verwendet wird. Die Daten enthalten keine Informationen, die Sie identifizieren, wie Namen, E-Mail-Adresse oder die Inhalte Ihrer Menüpläne. Sie können dies jederzeit mit „Nutzungsdaten teilen“ im Einstellungsbildschirm der App deaktivieren (Werbung und Kaufabwicklung sind davon nicht betroffen).",
         s2_title: "4. Werbung",
-        s2_p: "Die App kann Werbung über Google AdMob anzeigen. AdMob kann den Werbe-Identifier (IDFA) Ihres Geräts verwenden, um Werbung auszuliefern. Weitere Informationen finden Sie unter dem folgenden Link.",
+        s2_p: "Wenn Sie „Plus“ nicht gekauft haben, kann die App Werbung über Google AdMob anzeigen. Zur Auslieferung und Messung von Werbung und zur Fehleranalyse kann AdMob Gerätekennungen, den anhand der IP-Adresse geschätzten ungefähren Standort, Informationen zu angezeigter Werbung und Ihren Interaktionen damit sowie Leistungs- und Absturzdaten erfassen. Der Werbe-Identifier (IDFA) wird nur verwendet, wenn Sie bei der Abfrage beim Start das Tracking erlauben. Diese Erlaubnis können Sie auf Ihrem iPhone unter Einstellungen > Datenschutz & Sicherheit > Tracking ändern. Je nach Wohnort kann eine Einwilligungsabfrage zur Werbung angezeigt werden. Auch wenn Sie „Plus“ gekauft haben, kann beim Start eine Datenübertragung zur Prüfung der Einwilligung zur Werbung stattfinden. Weitere Informationen finden Sie unter dem folgenden Link.",
         s2_glink: "Datenschutzerklärung von Google",
-        s3_title: "5. Weitergabe von Daten an Dritte",
-        s3_p: "Der Entwickler gibt Ihre Informationen nicht an Dritte weiter, außer wenn dies gesetzlich vorgeschrieben ist.",
-        s4_title: "6. Löschen von Daten",
-        s4_p: "Durch die Deinstallation der App werden die auf Ihrem Gerät gespeicherten Daten gelöscht. Mit iCloud synchronisierte Daten können in den Geräteeinstellungen oder in den App-Einstellungen entfernt werden.",
-        s5_title: "7. Änderungen dieser Erklärung",
+        s_purchase_title: "5. In-App-Käufe",
+        s_purchase_p: "Kauf und Wiederherstellung von „Plus“ erfolgen über die In-App-Käufe von Apple; zur Verwaltung des Kaufstatus nutzt die App den Dienst der RevenueCat, Inc. Beim Start der App sowie beim Kauf oder Wiederherstellen wird an RevenueCat gesendet: eine automatisch erzeugte Nutzerkennung, Kaufinformationen (Produkt, Preis, Währung, Kaufdatum, Beleg usw.), eine Gerätekennung (IDFV), Angaben wie Betriebssystem- und App-Version, der Bezugsweg der App und ob das Gerät dem Entwickler gehört (dies wird auch ohne Kauf gesendet). Ihr Name, Ihre E-Mail-Adresse und die Inhalte Ihrer Menüpläne werden nicht gesendet. Zahlungsdaten wie Kreditkartendaten werden von Apple verarbeitet; der Entwickler erhält sie nicht. Das Deaktivieren von „Nutzungsdaten teilen“ beendet diese Übertragung nicht.",
+        s_purchase_link: "Datenschutzerklärung von RevenueCat",
+        s3_title: "6. Weitergabe von Daten an Dritte",
+        s3_p: "Der Entwickler gibt Ihre Informationen nicht an Dritte weiter, außer bei Übertragungen, die mit der Nutzung der oben genannten Dienste (Apple, Google, RevenueCat) verbunden sind, und wenn dies gesetzlich vorgeschrieben ist.",
+        s4_title: "7. Löschen von Daten",
+        s4_p: "Durch die Deinstallation der App werden die auf Ihrem Gerät gespeicherten Daten gelöscht. Mit iCloud synchronisierte Daten bleiben nach der Deinstallation erhalten und können bei einer erneuten Installation wiederhergestellt werden. Wenn Sie in der App Menüpläne, Gerichte usw. löschen, wird dies auch im iCloud-Backup übernommen, sofern die iCloud-Synchronisierung stattfindet. Die App hat keine Funktion, um das gesamte iCloud-Backup auf einmal zu löschen. Exportierte Dateien löschen Sie bitte dort, wo Sie sie gespeichert oder geteilt haben. Bereits an Google oder RevenueCat gesendete Daten werden durch die Deinstallation der App nicht gelöscht. Bei Fragen zu diesen Daten nutzen Sie bitte den unten stehenden Kontakt.",
+        s5_title: "8. Änderungen dieser Erklärung",
         s5_p: "Diese Erklärung kann bei Bedarf aktualisiert werden. Die überarbeitete Fassung wird auf dieser Seite veröffentlicht.",
-        s6_title: "8. Kontakt",
+        s6_title: "9. Kontakt",
         s6_p: "Bei Fragen zum Datenschutz kontaktieren Sie uns bitte unten.",
         s6_email_label: "E-Mail: ",
-        updated: "Zuletzt aktualisiert: 1. September 2026"
+        updated: "Zuletzt aktualisiert: 31. Dezember 2026"
       }
     };
 
