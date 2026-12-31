@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrollback サポート</title>
+  <link rel="icon" href="./assets/icon.png">
+
+  <!-- OGP は英語で直書きし、JS では書き換えない。 -->
+  <meta name="description" content="Support for Scrollback, an offline-first iPhone app for looking back through your photos. Contact form and common questions.">
+  <link rel="canonical" href="https://nakakei6439.github.io/scrollback/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nakakei6439.github.io/scrollback/">
+  <meta property="og:title" content="Scrollback — Support">
+  <meta property="og:description" content="Support for Scrollback, an offline-first iPhone app for looking back through your photos. Contact form and common questions.">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Hiragino Sans', 'Apple SD Gothic Neo', 'PingFang SC', 'PingFang TC', sans-serif; color: #1C1C1E; background: #F7F8FC; line-height: 1.7; overflow-wrap: anywhere; }
+    header { background: #fff; text-align: center; padding: 64px 20px 32px; }
+    header img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 6px 20px rgba(40,50,110,.25); }
+    h1 { font-size: 24px; margin-top: 14px; }
+    .tag { color: #555; font-size: 15px; }
+    main { max-width: 640px; margin: 0 auto; padding: 24px 16px 40px; }
+    section { background: #fff; border-radius: 16px; padding: 22px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+    h2 { font-size: 18px; color: #1D63C9; margin-bottom: 8px; }
+    p, li { font-size: 15px; margin-bottom: 6px; }
+    ul { padding-left: 1.3em; }
+    a { color: #1D63C9; }
+    details { border-top: 1px solid #ECEDF3; padding: 10px 0; }
+    details:first-of-type { border-top: 0; }
+    summary { font-weight: 600; cursor: pointer; }
+    details p { color: #444; padding-top: 6px; }
+    footer { text-align: center; color: #777; font-size: 13px; padding: 0 16px 32px; }
+    .contact-form { display: block; width: 100%; max-width: 100%; height: 1140px; border: 0; border-radius: 8px; background: #fff; }
+    @media (min-width: 430px) { .contact-form { height: 1040px; } }
+    @media (min-width: 680px) { .contact-form { height: 840px; } }
+    .contact-open { font-size: 13px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./assets/icon.png" width="88" height="88" alt="">
+    <h1>Scrollback</h1>
+    <p class="tag" data-i18n="tag">電波がなくても、あの日・あの場所へ。</p>
+  </header>
+  <main>
+    <section>
+      <h2 data-i18n="about_h">Scrollback について</h2>
+      <p data-i18n="about">写真を 1 枚ずつ全画面で縦に流し、撮影日・「◯年前」・地名・小さな地図・撮影情報（機種・F 値・シャッター速度・ISO）を重ねて見返す iPhone アプリです。</p>
+      <p data-i18n="req">対応: iPhone（iOS 17 以降）。アプリの画面は日本語のみです。</p>
+    </section>
+    <section id="contact">
+      <h2 data-i18n="contact">お問い合わせ</h2>
+      <p data-i18n="contactDesc">ご質問・ご要望・不具合は、こちらからお送りください。</p>
+      <iframe class="contact-form" src="https://docs.google.com/forms/d/e/1FAIpQLSe9uUDse9qG-GjPFgtd_aYVDV0oSWK9tR48etcXjt-MMnRByA/viewform?embedded=true" title="お問い合わせフォーム / Contact form" loading="lazy"></iframe>
+      <p class="contact-open"><a href="https://docs.google.com/forms/d/e/1FAIpQLSe9uUDse9qG-GjPFgtd_aYVDV0oSWK9tR48etcXjt-MMnRByA/viewform" target="_blank" rel="noopener" data-i18n="formOpen">フォームが表示されないときは、別タブで開く</a></p>
+    </section>
+    <section>
+      <h2 data-i18n="faq">よくある質問</h2>
+      <details open><summary data-i18n="off_q">電波がなくても使えますか？</summary><p><span data-i18n="off_a">地名と地図はアプリに同梱したデータだけで表示します。iCloud に置いた写真の高画質版は電波があるときに取得し、取得できていないときは端末内の縮小版を表示して「☁ 縮小版」の札を出すことがあります。</span></p></details>
+      <details><summary data-i18n="send_q">写真や位置情報は外に送られますか？</summary><p><span data-i18n="send_a">送りません。アプリは写真・位置情報・撮影情報を、開発者や第三者のサーバーに送信しません。</span></p></details>
+      <details><summary data-i18n="lim_q">写真が一部しか出ない／出ません</summary><p><span data-i18n="lim_a">端末の「設定」&gt; アプリ &gt; Scrollback &gt; 写真 で、「すべての写真」を選んでください。</span></p></details>
+      <details><summary data-i18n="noloc_q">地名や地図が出ない写真があります</summary><p><span data-i18n="noloc_a">位置情報の無い写真では、地名と地図は表示されません。撮影情報も、写真に含まれている項目だけを表示します。</span></p></details>
+      <details><summary data-i18n="del_q">写真を削除するには？</summary><p><span data-i18n="del_a">写真を長押しすると「消す予定」の印が付きます。右下の (…) から「消す予定の写真」を開き、「まとめて削除」を押して iOS の削除の確認で承認すると削除されます。削除した写真は「最近削除した項目」に 30 日間残ります。iCloud 共有写真ライブラリの写真は、参加している全員の端末からも消えます。</span></p></details>
+      <details><summary data-i18n="home_q">「自宅」の登録をやめるには？</summary><p><span data-i18n="home_a">「設定」の「自宅の登録をやめる」を押してください。登録した場所はこの端末の中に保存し、開発者には送られません。</span></p></details>
+      <details><summary data-i18n="paid_q">有料のデザインと、購入の復元</summary><p data-i18n="paid_a">基本のデザインは無料で、ほかのデザインと地図の種類は買い切り（定期購読ではありません）の購入で使えます。購入済みなのに使えないときは、「設定」またはデザイン選択の画面の「購入を復元」を押してください。購入は Apple が処理します。</p></details>
+      <details><summary data-i18n="ads_q">広告は出ますか？</summary><p><span data-i18n="ads_a">今のアプリは広告を表示しません。</span></p></details>
+    </section>
+
+  </main>
+  <footer>
+    <p><a href="./privacy.html" data-i18n="privacy">プライバシーポリシー</a></p>
+    <p>© 2026 Keita Nakagawa</p>
+  </footer>
+
+  <script src="/assets/i18n.js"></script>
+  <script>
+    var I18N = {
+  "ja": {
+    "pageTitle": "Scrollback サポート",
+    "formOpen": "フォームが表示されないときは、別タブで開く",
+    "contact": "お問い合わせ",
+    "contactDesc": "ご質問・ご要望・不具合は、こちらからお送りください。",
+    "faq": "よくある質問",
+    "privacy": "プライバシーポリシー",
+    "tag": "電波がなくても、あの日・あの場所へ。",
+    "about_h": "Scrollback について",
+    "about": "写真を 1 枚ずつ全画面で縦に流し、撮影日・「◯年前」・地名・小さな地図・撮影情報（機種・F 値・シャッター速度・ISO）を重ねて見返す iPhone アプリです。",
+    "req": "対応: iPhone（iOS 17 以降）。アプリの画面は日本語のみです。",
+    "off_q": "電波がなくても使えますか？",
+    "off_a": "地名と地図はアプリに同梱したデータだけで表示します。iCloud に置いた写真の高画質版は電波があるときに取得し、取得できていないときは端末内の縮小版を表示して「☁ 縮小版」の札を出すことがあります。",
+    "send_q": "写真や位置情報は外に送られますか？",
+    "send_a": "送りません。アプリは写真・位置情報・撮影情報を、開発者や第三者のサーバーに送信しません。",
+    "lim_q": "写真が一部しか出ない／出ません",
+    "lim_a": "端末の「設定」> アプリ > Scrollback > 写真 で、「すべての写真」を選んでください。",
+    "noloc_q": "地名や地図が出ない写真があります",
+    "noloc_a": "位置情報の無い写真では、地名と地図は表示されません。撮影情報も、写真に含まれている項目だけを表示します。",
+    "del_q": "写真を削除するには？",
+    "del_a": "写真を長押しすると「消す予定」の印が付きます。右下の (…) から「消す予定の写真」を開き、「まとめて削除」を押して iOS の削除の確認で承認すると削除されます。削除した写真は「最近削除した項目」に 30 日間残ります。iCloud 共有写真ライブラリの写真は、参加している全員の端末からも消えます。",
+    "home_q": "「自宅」の登録をやめるには？",
+    "home_a": "「設定」の「自宅の登録をやめる」を押してください。登録した場所はこの端末の中に保存し、開発者には送られません。",
+    "paid_q": "有料のデザインと、購入の復元",
+    "paid_a": "基本のデザインは無料で、ほかのデザインと地図の種類は買い切り（定期購読ではありません）の購入で使えます。購入済みなのに使えないときは、「設定」またはデザイン選択の画面の「購入を復元」を押してください。購入は Apple が処理します。",
+    "ads_q": "広告は出ますか？",
+    "ads_a": "今のアプリは広告を表示しません。"
+  },
+  "en": {
+    "pageTitle": "Scrollback — Support",
+    "formOpen": "Form not showing? Open it in a new tab",
+    "contact": "Contact Us",
+    "contactDesc": "Send questions, requests, or bug reports here.",
+    "faq": "Questions",
+    "privacy": "Privacy Policy",
+    "tag": "Back to that day and that place, even without a signal.",
+    "about_h": "About Scrollback",
+    "about": "An iPhone app that shows your photos one per screen in a vertical feed, with the date taken, how many years ago, the place name, a small map and camera details (model, f-number, shutter speed, ISO) on top.",
+    "req": "Requires iPhone with iOS 17 or later. The app’s screens are in Japanese only.",
+    "off_q": "Does it work without a signal?",
+    "off_a": "Place names and maps come only from data bundled with the app. Full-quality versions of photos kept in iCloud are fetched when you have a connection; until then the smaller on-device copy is shown, sometimes with a “☁ 縮小版” (reduced copy) label.",
+    "send_q": "Are my photos or locations sent anywhere?",
+    "send_a": "No. The app does not send your photos, locations or camera details to the developer’s or anyone else’s servers.",
+    "lim_q": "Only some photos (or none) appear",
+    "lim_a": "In your device’s Settings, go to Apps > Scrollback > Photos and choose full access to all photos.",
+    "noloc_q": "Some photos show no place name or map",
+    "noloc_a": "Photos without location data show no place name or map. Camera details are shown only for what the photo contains.",
+    "del_q": "How do I delete photos?",
+    "del_a": "Long-press a photo to mark it “消す予定” (to delete). Open “消す予定の写真” from the (…) button at the bottom right, tap “まとめて削除” (delete all) and approve the iOS confirmation. Deleted photos stay in Recently Deleted for 30 days. Photos in an iCloud Shared Photo Library are removed for every participant.",
+    "home_q": "How do I remove my home location?",
+    "home_a": "Open Settings in the app and tap “自宅の登録をやめる” (remove home). The registered place is saved on this device and is not sent to the developer.",
+    "paid_q": "Paid designs and restoring purchases",
+    "paid_a": "The basic design is free; the other designs and map styles are unlocked by a one-time purchase (not a subscription). If you bought it but cannot use them, tap “購入を復元” (restore purchase) in Settings or on the design screen. Purchases are handled by Apple.",
+    "ads_q": "Are there ads?",
+    "ads_a": "The app currently shows no ads."
+  },
+  "de": {
+    "pageTitle": "Scrollback — Support",
+    "formOpen": "Formular wird nicht angezeigt? In neuem Tab öffnen",
+    "contact": "Kontakt",
+    "contactDesc": "Fragen, Wünsche oder Fehlerberichte können Sie hier senden.",
+    "faq": "Häufige Fragen",
+    "privacy": "Datenschutzerklärung",
+    "tag": "Zurück zu jenem Tag und Ort – auch ohne Empfang.",
+    "about_h": "Über Scrollback",
+    "about": "Eine iPhone-App, die Ihre Fotos einzeln im Vollbild als vertikalen Feed zeigt – mit Aufnahmedatum, „vor wie vielen Jahren“, Ortsname, kleiner Karte und Aufnahmedaten (Kameramodell, Blende, Belichtungszeit, ISO).",
+    "req": "Benötigt ein iPhone mit iOS 17 oder neuer. Die App ist nur auf Japanisch.",
+    "off_q": "Funktioniert die App ohne Empfang?",
+    "off_a": "Ortsnamen und Karten stammen ausschließlich aus Daten in der App. Vollqualitätsversionen von iCloud-Fotos werden bei bestehender Verbindung geladen; bis dahin wird die kleinere Version auf dem Gerät gezeigt, teils mit dem Hinweis „☁ 縮小版“ (verkleinerte Version).",
+    "send_q": "Werden meine Fotos oder Standorte irgendwohin gesendet?",
+    "send_a": "Nein. Die App sendet weder Fotos noch Standorte oder Aufnahmedaten an Server des Entwicklers oder Dritter.",
+    "lim_q": "Es werden nur einige oder keine Fotos angezeigt",
+    "lim_a": "Wählen Sie in den Geräteeinstellungen unter Apps > Scrollback > Fotos den Zugriff auf alle Fotos.",
+    "noloc_q": "Bei manchen Fotos fehlen Ortsname und Karte",
+    "noloc_a": "Fotos ohne Standortdaten zeigen weder Ortsname noch Karte. Aufnahmedaten werden nur angezeigt, soweit sie im Foto enthalten sind.",
+    "del_q": "Wie lösche ich Fotos?",
+    "del_a": "Halten Sie ein Foto gedrückt, um es als „消す予定“ (zum Löschen) zu markieren. Öffnen Sie über die Taste (…) unten rechts „消す予定の写真“, tippen Sie auf „まとめて削除“ (alle löschen) und bestätigen Sie die iOS-Abfrage. Gelöschte Fotos bleiben 30 Tage unter „Zuletzt gelöscht“. Fotos in einer geteilten iCloud-Fotomediathek werden bei allen Teilnehmenden entfernt.",
+    "home_q": "Wie entferne ich meinen Wohnort?",
+    "home_a": "Tippen Sie in den App-Einstellungen auf „自宅の登録をやめる“ (Wohnort entfernen). Der Ort wird auf diesem Gerät gespeichert und nicht an den Entwickler gesendet.",
+    "paid_q": "Kostenpflichtige Designs und Käufe wiederherstellen",
+    "paid_a": "Das Basisdesign ist kostenlos; die anderen Designs und Kartenstile werden durch einen Einmalkauf (kein Abo) freigeschaltet. Falls sie trotz Kauf nicht nutzbar sind, tippen Sie in den Einstellungen oder im Design-Bildschirm auf „購入を復元“ (Kauf wiederherstellen). Käufe werden von Apple abgewickelt.",
+    "ads_q": "Gibt es Werbung?",
+    "ads_a": "Die App zeigt derzeit keine Werbung."
+  },
+  "es": {
+    "pageTitle": "Scrollback — Soporte",
+    "formOpen": "¿No se muestra el formulario? Ábrelo en una pestaña nueva",
+    "contact": "Contacto",
+    "contactDesc": "Envía aquí tus preguntas, sugerencias o informes de errores.",
+    "faq": "Preguntas frecuentes",
+    "privacy": "Política de privacidad",
+    "tag": "Vuelve a aquel día y aquel lugar, incluso sin cobertura.",
+    "about_h": "Acerca de Scrollback",
+    "about": "Una app para iPhone que muestra tus fotos de una en una, a pantalla completa y en vertical, con la fecha, cuántos años hace, el nombre del lugar, un pequeño mapa y los datos de la toma (modelo, número f, velocidad e ISO).",
+    "req": "Requiere iPhone con iOS 17 o posterior. La app está solo en japonés.",
+    "off_q": "¿Funciona sin cobertura?",
+    "off_a": "Los nombres de lugares y los mapas salen solo de datos incluidos en la app. Las versiones en alta calidad de las fotos de iCloud se descargan cuando hay conexión; mientras tanto se muestra la copia reducida del dispositivo, a veces con la etiqueta «☁ 縮小版» (versión reducida).",
+    "send_q": "¿Se envían mis fotos o ubicaciones a algún sitio?",
+    "send_a": "No. La app no envía tus fotos, ubicaciones ni datos de la toma a servidores del desarrollador ni de terceros.",
+    "lim_q": "Solo aparecen algunas fotos o ninguna",
+    "lim_a": "En Ajustes del dispositivo, ve a Apps > Scrollback > Fotos y permite el acceso a todas las fotos.",
+    "noloc_q": "Algunas fotos no muestran lugar ni mapa",
+    "noloc_a": "Las fotos sin datos de ubicación no muestran lugar ni mapa. De los datos de la toma solo se muestra lo que contiene la foto.",
+    "del_q": "¿Cómo borro fotos?",
+    "del_a": "Mantén pulsada una foto para marcarla como «消す予定» (para borrar). Abre «消す予定の写真» desde el botón (…) abajo a la derecha, toca «まとめて削除» (borrar todo) y aprueba la confirmación de iOS. Las fotos borradas permanecen 30 días en Eliminado. En una fototeca compartida de iCloud, se borran para todos los participantes.",
+    "home_q": "¿Cómo quito la ubicación de casa?",
+    "home_a": "En los ajustes de la app, toca «自宅の登録をやめる» (quitar casa). El lugar registrado se guarda en este dispositivo y no se envía al desarrollador.",
+    "paid_q": "Diseños de pago y restaurar compras",
+    "paid_a": "El diseño básico es gratuito; los demás diseños y estilos de mapa se desbloquean con una compra única (no es suscripción). Si ya la hiciste y no puedes usarlos, toca «購入を復元» (restaurar compra) en los ajustes o en la pantalla de diseños. Apple gestiona las compras.",
+    "ads_q": "¿Hay anuncios?",
+    "ads_a": "Actualmente la app no muestra anuncios."
+  },
+  "fr": {
+    "pageTitle": "Scrollback — Assistance",
+    "formOpen": "Le formulaire ne s’affiche pas ? Ouvrez-le dans un nouvel onglet",
+    "contact": "Nous contacter",
+    "contactDesc": "Envoyez ici vos questions, demandes ou signalements de bogues.",
+    "faq": "Questions fréquentes",
+    "privacy": "Politique de confidentialité",
+    "tag": "Revenez à ce jour et à ce lieu, même sans réseau.",
+    "about_h": "À propos de Scrollback",
+    "about": "Une app iPhone qui affiche vos photos une par une en plein écran, dans un fil vertical, avec la date, le nombre d’années écoulées, le nom du lieu, une petite carte et les données de prise de vue (appareil, ouverture, vitesse, ISO).",
+    "req": "Nécessite un iPhone sous iOS 17 ou version ultérieure. L’app est uniquement en japonais.",
+    "off_q": "Fonctionne-t-elle sans réseau ?",
+    "off_a": "Les noms de lieux et les cartes proviennent uniquement de données intégrées à l’app. Les versions haute qualité des photos iCloud sont récupérées quand vous êtes connecté ; en attendant, la copie réduite de l’appareil s’affiche, parfois avec l’étiquette « ☁ 縮小版 » (version réduite).",
+    "send_q": "Mes photos ou positions sont-elles envoyées quelque part ?",
+    "send_a": "Non. L’app n’envoie ni vos photos, ni vos positions, ni les données de prise de vue aux serveurs du développeur ou de tiers.",
+    "lim_q": "Seules certaines photos (ou aucune) apparaissent",
+    "lim_a": "Dans les réglages de l’appareil, allez dans Apps > Scrollback > Photos et autorisez l’accès à toutes les photos.",
+    "noloc_q": "Certaines photos n’affichent ni lieu ni carte",
+    "noloc_a": "Les photos sans données de localisation n’affichent ni lieu ni carte. Seules les données de prise de vue présentes dans la photo sont affichées.",
+    "del_q": "Comment supprimer des photos ?",
+    "del_a": "Appuyez longuement sur une photo pour la marquer « 消す予定 » (à supprimer). Ouvrez « 消す予定の写真 » avec le bouton (…) en bas à droite, touchez « まとめて削除 » (tout supprimer) et validez la confirmation iOS. Les photos supprimées restent 30 jours dans Supprimés récemment. Dans une photothèque partagée iCloud, elles sont supprimées pour tous les participants.",
+    "home_q": "Comment retirer le lieu « domicile » ?",
+    "home_a": "Dans les réglages de l’app, touchez « 自宅の登録をやめる » (retirer le domicile). Le lieu enregistré est conservé sur cet appareil et n’est pas envoyé au développeur.",
+    "paid_q": "Designs payants et restauration des achats",
+    "paid_a": "Le design de base est gratuit ; les autres designs et styles de carte sont débloqués par un achat unique (pas un abonnement). Si vous l’avez acheté mais ne pouvez pas les utiliser, touchez « 購入を復元 » (restaurer l’achat) dans les réglages ou sur l’écran des designs. Les achats sont gérés par Apple.",
+    "ads_q": "Y a-t-il des publicités ?",
+    "ads_a": "L’app n’affiche actuellement aucune publicité."
+  },
+  "ko": {
+    "pageTitle": "Scrollback — 지원",
+    "formOpen": "양식이 표시되지 않으면 새 탭에서 열기",
+    "contact": "문의하기",
+    "contactDesc": "질문, 요청 사항, 오류 신고는 여기로 보내 주세요.",
+    "faq": "자주 묻는 질문",
+    "privacy": "개인정보 처리방침",
+    "tag": "신호가 없어도, 그날 그곳으로.",
+    "about_h": "Scrollback 소개",
+    "about": "사진을 한 장씩 전체 화면으로 세로로 넘기며 촬영일, 몇 년 전인지, 지명, 작은 지도, 촬영 정보(기종, 조리개값, 셔터 속도, ISO)를 함께 보는 iPhone 앱입니다.",
+    "req": "iOS 17 이상의 iPhone이 필요합니다. 앱 화면은 일본어만 지원합니다.",
+    "off_q": "신호가 없어도 사용할 수 있나요?",
+    "off_a": "지명과 지도는 앱에 포함된 데이터만으로 표시합니다. iCloud에 있는 사진의 고화질 버전은 연결이 있을 때 가져오며, 그 전에는 기기의 축소판을 표시하고 '☁ 縮小版'(축소판) 표시가 나올 수 있습니다.",
+    "send_q": "사진이나 위치 정보가 외부로 전송되나요?",
+    "send_a": "아니요. 앱은 사진, 위치 정보, 촬영 정보를 개발자나 제3자의 서버로 보내지 않습니다.",
+    "lim_q": "일부 사진만 나오거나 아무것도 안 나와요",
+    "lim_a": "기기의 설정 > 앱 > Scrollback > 사진에서 모든 사진 접근을 선택해 주세요.",
+    "noloc_q": "지명이나 지도가 나오지 않는 사진이 있어요",
+    "noloc_a": "위치 정보가 없는 사진에는 지명과 지도가 표시되지 않습니다. 촬영 정보도 사진에 포함된 항목만 표시합니다.",
+    "del_q": "사진을 삭제하려면?",
+    "del_a": "사진을 길게 누르면 '消す予定'(삭제 예정) 표시가 붙습니다. 오른쪽 아래 (…) 버튼에서 '消す予定の写真'을 열고 'まとめて削除'(모두 삭제)를 누른 뒤 iOS 삭제 확인에서 승인하면 삭제됩니다. 삭제한 사진은 '최근 삭제된 항목'에 30일 동안 남습니다. iCloud 공유 사진 보관함의 사진은 모든 참여자의 기기에서도 삭제됩니다.",
+    "home_q": "'자택' 등록을 해제하려면?",
+    "home_a": "앱 설정에서 '自宅の登録をやめる'(자택 등록 해제)를 누르세요. 등록한 장소는 이 기기에 저장되며 개발자에게 전송되지 않습니다.",
+    "paid_q": "유료 디자인과 구매 복원",
+    "paid_a": "기본 디자인은 무료이며, 다른 디자인과 지도 종류는 일회성 구매(구독 아님)로 사용할 수 있습니다. 구매했는데 사용할 수 없으면 설정 또는 디자인 선택 화면에서 '購入を復元'(구매 복원)을 누르세요. 구매는 Apple이 처리합니다.",
+    "ads_q": "광고가 있나요?",
+    "ads_a": "현재 앱은 광고를 표시하지 않습니다."
+  },
+  "zh-Hans": {
+    "pageTitle": "Scrollback — 支持",
+    "formOpen": "表单未显示？在新标签页中打开",
+    "contact": "联系我们",
+    "contactDesc": "如有问题、建议或故障报告，请在此发送。",
+    "faq": "常见问题",
+    "privacy": "隐私政策",
+    "tag": "即使没有信号，也能回到那一天、那个地方。",
+    "about_h": "关于 Scrollback",
+    "about": "一款 iPhone 应用：以纵向信息流逐张全屏浏览照片，并叠加拍摄日期、“几年前”、地名、小地图和拍摄信息（机型、光圈值、快门速度、ISO）。",
+    "req": "需要 iOS 17 或更高版本的 iPhone。应用界面仅支持日语。",
+    "off_q": "没有信号也能用吗？",
+    "off_a": "地名和地图仅使用应用内置的数据显示。iCloud 中照片的高画质版本会在有网络时下载；在此之前显示设备上的缩小版，有时会出现“☁ 縮小版”（缩小版）标记。",
+    "send_q": "照片或位置信息会被发送到外部吗？",
+    "send_a": "不会。应用不会将您的照片、位置信息或拍摄信息发送到开发者或第三方的服务器。",
+    "lim_q": "只显示部分照片或不显示照片",
+    "lim_a": "请在设备的“设置”> App > Scrollback > 照片中选择允许访问所有照片。",
+    "noloc_q": "有些照片不显示地名和地图",
+    "noloc_a": "没有位置信息的照片不显示地名和地图。拍摄信息也只显示照片中包含的项目。",
+    "del_q": "如何删除照片？",
+    "del_a": "长按照片可标记为“消す予定”（待删除）。从右下角 (…) 打开“消す予定の写真”，点按“まとめて削除”（全部删除）并在 iOS 删除确认中同意后即删除。删除的照片会在“最近删除”中保留 30 天。iCloud 共享图库中的照片会从所有参与者的设备上删除。",
+    "home_q": "如何取消“自家”登记？",
+    "home_a": "在应用的设置中点按“自宅の登録をやめる”（取消自家登记）。登记的地点保存在本设备上，不会发送给开发者。",
+    "paid_q": "付费设计与恢复购买",
+    "paid_a": "基本设计免费；其他设计和地图样式通过一次性购买（非订阅）解锁。如已购买但无法使用，请在设置或设计选择画面点按“購入を復元”（恢复购买）。购买由 Apple 处理。",
+    "ads_q": "有广告吗？",
+    "ads_a": "当前应用不显示广告。"
+  },
+  "zh-Hant": {
+    "pageTitle": "Scrollback — 支援",
+    "formOpen": "表單未顯示？在新分頁中開啟",
+    "contact": "聯絡我們",
+    "contactDesc": "如有問題、建議或錯誤回報，請在此傳送。",
+    "faq": "常見問題",
+    "privacy": "隱私權政策",
+    "tag": "即使沒有訊號，也能回到那一天、那個地方。",
+    "about_h": "關於 Scrollback",
+    "about": "一款 iPhone App：以直向動態方式逐張全螢幕瀏覽照片，並疊加拍攝日期、「幾年前」、地名、小地圖和拍攝資訊（機型、光圈值、快門速度、ISO）。",
+    "req": "需要 iOS 17 或以上版本的 iPhone。App 介面僅支援日文。",
+    "off_q": "沒有訊號也能用嗎？",
+    "off_a": "地名和地圖僅使用 App 內建的資料顯示。iCloud 中照片的高畫質版本會在有網路時下載；在此之前顯示裝置上的縮小版，有時會出現「☁ 縮小版」（縮小版）標記。",
+    "send_q": "照片或位置資訊會被傳送到外部嗎？",
+    "send_a": "不會。App 不會將您的照片、位置資訊或拍攝資訊傳送到開發者或第三方的伺服器。",
+    "lim_q": "只顯示部分照片或不顯示照片",
+    "lim_a": "請在裝置的「設定」> App > Scrollback > 照片中選擇允許取用所有照片。",
+    "noloc_q": "有些照片不顯示地名和地圖",
+    "noloc_a": "沒有位置資訊的照片不顯示地名和地圖。拍攝資訊也只顯示照片中包含的項目。",
+    "del_q": "如何刪除照片？",
+    "del_a": "長按照片可標記為「消す予定」（待刪除）。從右下角 (…) 打開「消す予定の写真」，點按「まとめて削除」（全部刪除）並在 iOS 刪除確認中同意後即刪除。刪除的照片會在「最近刪除」中保留 30 天。iCloud 共享照片圖庫中的照片會從所有參與者的裝置上刪除。",
+    "home_q": "如何取消「住家」登錄？",
+    "home_a": "在 App 的設定中點按「自宅の登録をやめる」（取消住家登錄）。登錄的地點儲存在本裝置上，不會傳送給開發者。",
+    "paid_q": "付費設計與恢復購買",
+    "paid_a": "基本設計免費；其他設計和地圖樣式透過一次性購買（非訂閱）解鎖。如已購買但無法使用，請在設定或設計選擇畫面點按「購入を復元」（恢復購買）。購買由 Apple 處理。",
+    "ads_q": "有廣告嗎？",
+    "ads_a": "目前 App 不顯示廣告。"
+  }
+};
+    FGI18N.init(I18N);
+  </script>
+</body>
+</html>

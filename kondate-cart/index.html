@@ -260,6 +260,13 @@
       font-size: 13px;
       color: #8E8E93;
     }
+    .contact-form { display: block; width: 100%; max-width: 100%; height: 1140px; border: 0; border-radius: 8px; background: #fff; }
+    @media (min-width: 430px) { .contact-form { height: 1040px; } }
+    @media (min-width: 680px) { .contact-form { height: 840px; } }
+    .contact-open { font-size: 13px; margin-top: 10px; }
+    .contact-row { padding: 14px 0; border-bottom: 1px solid #F2F2F7; font-size: 15px; }
+    .contact-row .support-link-left { margin-bottom: 12px; }
+    .contact-open a { color: #E8692A; }
   </style>
 </head>
 <body>
@@ -402,14 +409,15 @@
         </div>
         <span class="chevron">›</span>
       </a>
-      <a class="support-link" href="mailto:nakakei6439@gmail.com">
+      <div class="contact-row" id="contact">
         <div class="support-link-left">
           <span class="support-link-icon">✉️</span>
           <span data-i18n="contactLink">お問い合わせ</span>
         </div>
-        <span class="chevron">›</span>
-      </a>
-      <a class="support-link" href="./privacy-policy.html">
+        <iframe class="contact-form" src="https://docs.google.com/forms/d/e/1FAIpQLSc3C5Uk5lfXiciCSxfWU5FnvYA3Z86cjUWmRw0TReY_Q4XDBw/viewform?embedded=true" title="お問い合わせフォーム / Contact form" loading="lazy"></iframe>
+        <p class="contact-open"><a href="https://docs.google.com/forms/d/e/1FAIpQLSc3C5Uk5lfXiciCSxfWU5FnvYA3Z86cjUWmRw0TReY_Q4XDBw/viewform" target="_blank" rel="noopener" data-i18n="formOpen">フォームが表示されないときは、別タブで開く</a></p>
+      </div>
+      <a class="support-link" href="./privacy.html">
         <div class="support-link-left">
           <span class="support-link-icon">🔒</span>
           <span data-i18n="privacyLink">プライバシーポリシー</span>
@@ -471,6 +479,7 @@
         reviewLink: "レビューを書く",
         guideLink: "使い方ガイド",
         contactLink: "お問い合わせ",
+        formOpen: "フォームが表示されないときは、別タブで開く",
         privacyLink: "プライバシーポリシー"
       },
       en: {
@@ -517,6 +526,7 @@
         reviewLink: "Write a Review",
         guideLink: "How to Use",
         contactLink: "Contact",
+        formOpen: "Form not showing? Open it in a new tab",
         privacyLink: "Privacy Policy"
       },
       es: {
@@ -563,6 +573,7 @@
         reviewLink: "Escribir una reseña",
         guideLink: "Guía de uso",
         contactLink: "Contacto",
+        formOpen: "¿No se muestra el formulario? Ábrelo en una pestaña nueva",
         privacyLink: "Política de privacidad"
       },
       "zh-Hans": {
@@ -609,6 +620,7 @@
         reviewLink: "撰写评价",
         guideLink: "使用指南",
         contactLink: "联系我们",
+        formOpen: "表单未显示？在新标签页中打开",
         privacyLink: "隐私政策"
       },
       "zh-Hant": {
@@ -655,6 +667,7 @@
         reviewLink: "撰寫評論",
         guideLink: "使用指南",
         contactLink: "聯絡我們",
+        formOpen: "表單未顯示？在新分頁中開啟",
         privacyLink: "隱私權政策"
       },
       ko: {
@@ -701,6 +714,7 @@
         reviewLink: "리뷰 작성하기",
         guideLink: "사용 가이드",
         contactLink: "문의하기",
+        formOpen: "양식이 표시되지 않으면 새 탭에서 열기",
         privacyLink: "개인정보 처리방침"
       },
       fr: {
@@ -747,6 +761,7 @@
         reviewLink: "Laisser un avis",
         guideLink: "Guide d'utilisation",
         contactLink: "Nous contacter",
+        formOpen: "Le formulaire ne s’affiche pas ? Ouvrez-le dans un nouvel onglet",
         privacyLink: "Politique de confidentialité"
       },
       de: {
@@ -793,6 +808,7 @@
         reviewLink: "Bewertung schreiben",
         guideLink: "Anleitung",
         contactLink: "Kontakt",
+        formOpen: "Formular wird nicht angezeigt? In neuem Tab öffnen",
         privacyLink: "Datenschutzerklärung"
       }
     };
